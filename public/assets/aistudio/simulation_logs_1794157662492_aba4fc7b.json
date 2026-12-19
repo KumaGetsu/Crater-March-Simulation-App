@@ -1,0 +1,1110 @@
+{
+  "fatalReport": null,
+  "memory": {
+    "usedJSHeapMB": 92.9,
+    "totalJSHeapMB": 117.3,
+    "heapLimitMB": 953.7
+  },
+  "logs": [
+    {
+      "timestamp": "2026-11-08T17:05:20.476Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:21.328Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [ws_zombie_socket_reconnect] WebSocket silent for 52909ms (readyState=0, role=viewer). Force-closing zombie socket and reconnecting.",
+      "data": {
+        "silentMs": 52909,
+        "role": "viewer"
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:05:21.364Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:22.077Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:22.887Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:23.676Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:24.544Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:25.276Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:26.099Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:26.979Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:27.681Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:28.477Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:29.287Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:30.146Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:30.414Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 10167ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 10167,
+        "role": "host",
+        "serverTickCount": 26591
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:05:30.889Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:31.676Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:32.476Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:33.311Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:33.883Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 13636ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 13636,
+        "role": "host",
+        "serverTickCount": 26591
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:05:34.088Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:34.876Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:35.691Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:36.476Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [ws_zombie_socket_reconnect] WebSocket silent for 68057ms (readyState=0, role=viewer). Force-closing zombie socket and reconnecting.",
+      "data": {
+        "silentMs": 68057,
+        "role": "viewer"
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:05:36.478Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:37.331Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:37.383Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 17136ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 17136,
+        "role": "host",
+        "serverTickCount": 26591
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:05:38.078Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:38.877Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:39.692Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:40.500Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:40.921Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 20674ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 20674,
+        "role": "host",
+        "serverTickCount": 26591
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:05:41.276Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:42.079Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:42.897Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:43.676Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:44.476Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:45.293Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:46.077Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:46.898Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:47.676Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:48.477Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:49.276Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:50.077Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:50.876Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:51.713Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [ws_zombie_socket_reconnect] WebSocket silent for 83293ms (readyState=0, role=viewer). Force-closing zombie socket and reconnecting.",
+      "data": {
+        "silentMs": 83293,
+        "role": "viewer"
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:05:51.735Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:52.497Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:53.284Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:54.113Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:54.882Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:55.682Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:56.476Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:57.286Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:58.104Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:58.877Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:05:59.677Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:00.512Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:01.277Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:01.883Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 10574ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 10574,
+        "role": "host",
+        "serverTickCount": 26591
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:06:02.083Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:02.881Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:03.676Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:04.479Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:05.277Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:06.077Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:06.918Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [ws_zombie_socket_reconnect] WebSocket silent for 98499ms (readyState=0, role=viewer). Force-closing zombie socket and reconnecting.",
+      "data": {
+        "silentMs": 98499,
+        "role": "viewer"
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:06:06.920Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:07.678Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:08.476Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:09.290Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:10.085Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:10.878Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:11.680Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:12.532Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:13.278Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:14.076Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:14.900Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:15.676Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:16.476Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:17.276Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:18.106Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:18.930Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:19.678Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:20.476Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:21.276Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:22.081Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [ws_zombie_socket_reconnect] WebSocket silent for 113662ms (readyState=0, role=viewer). Force-closing zombie socket and reconnecting.",
+      "data": {
+        "silentMs": 113662,
+        "role": "viewer"
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:06:22.082Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:22.879Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:22.882Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 10147ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 10147,
+        "role": "host",
+        "serverTickCount": 26591
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:06:23.710Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:24.477Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:25.276Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:26.108Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:26.899Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:27.676Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:28.481Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:29.277Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:30.126Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:30.887Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:31.676Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:32.476Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:33.276Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:33.383Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 10099ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 10099,
+        "role": "host",
+        "serverTickCount": 26591
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:06:34.084Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:34.885Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:35.676Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:36.477Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:36.883Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 13600ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 13600,
+        "role": "host",
+        "serverTickCount": 26591
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:06:37.276Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [ws_zombie_socket_reconnect] WebSocket silent for 128857ms (readyState=0, role=viewer). Force-closing zombie socket and reconnecting.",
+      "data": {
+        "silentMs": 128857,
+        "role": "viewer"
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:06:37.277Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:38.077Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:38.922Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:39.677Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:40.392Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 17109ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 17109,
+        "role": "host",
+        "serverTickCount": 26591
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:06:40.477Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:41.286Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:42.095Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:42.927Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:43.677Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:44.477Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:45.290Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:46.132Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:46.881Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:47.677Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:48.532Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:49.276Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:50.076Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:50.892Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:51.676Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:52.476Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [ws_zombie_socket_reconnect] WebSocket silent for 144057ms (readyState=0, role=viewer). Force-closing zombie socket and reconnecting.",
+      "data": {
+        "silentMs": 144057,
+        "role": "viewer"
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:06:52.477Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:53.276Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:54.078Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:54.876Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:55.687Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:56.483Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:57.279Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:58.126Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:58.877Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:06:59.676Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:00.499Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:01.277Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:02.082Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:02.881Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:03.698Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:04.476Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:04.882Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 10851ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 10851,
+        "role": "host",
+        "serverTickCount": 26591
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:07:05.278Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:06.081Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:06.924Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:07.678Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [ws_zombie_socket_reconnect] WebSocket silent for 159259ms (readyState=0, role=viewer). Force-closing zombie socket and reconnecting.",
+      "data": {
+        "silentMs": 159259,
+        "role": "viewer"
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:07:07.679Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:08.477Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:09.329Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:10.077Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:10.894Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:11.729Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:12.477Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:13.280Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:14.093Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:14.877Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:15.387Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 10164ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 10164,
+        "role": "host",
+        "serverTickCount": 26591
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:07:15.679Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:16.485Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:17.319Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:18.085Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:18.877Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:19.677Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:20.510Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:21.281Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:22.076Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:22.876Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [ws_zombie_socket_reconnect] WebSocket silent for 174457ms (readyState=0, role=viewer). Force-closing zombie socket and reconnecting.",
+      "data": {
+        "silentMs": 174457,
+        "role": "viewer"
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:07:22.877Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:23.691Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:24.504Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:25.277Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:26.076Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:26.876Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:27.678Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:28.506Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:29.418Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:30.077Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:30.895Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:31.717Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:32.491Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:33.326Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:34.076Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:34.876Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:35.695Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:36.383Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 9913ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 9913,
+        "role": "host",
+        "serverTickCount": 26591
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:07:36.534Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:37.283Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:38.076Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [ws_zombie_socket_reconnect] WebSocket silent for 189657ms (readyState=0, role=viewer). Force-closing zombie socket and reconnecting.",
+      "data": {
+        "silentMs": 189657,
+        "role": "viewer"
+      }
+    },
+    {
+      "timestamp": "2026-11-08T17:07:38.077Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:38.894Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:39.733Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:40.480Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:41.276Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-08T17:07:42.110Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    }
+  ]
+}

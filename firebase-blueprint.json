@@ -1,0 +1,87 @@
+{
+  "entities": {
+    "SimulationState": {
+      "title": "SimulationState",
+      "description": "The saved state of the AI ecosystem.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "The user who owns this simulation"
+        },
+        "hostEmail": {
+          "type": "string",
+          "description": "Email of the authorized host server"
+        },
+        "resetId": {
+          "type": "number",
+          "description": "Timestamp epoch of the most recent ecosystem reset"
+        },
+        "dinos": {
+          "type": "string",
+          "description": "JSON stringified dinos array to bypass nested rules complexity and save space"
+        },
+        "eggs": {
+          "type": "string",
+          "description": "JSON stringified eggs array"
+        },
+        "hazards": {
+          "type": "string",
+          "description": "JSON stringified hazards array"
+        },
+        "waterPools": {
+          "type": "string",
+          "description": "JSON stringified water pools array"
+        },
+        "trails": {
+          "type": "string",
+          "description": "JSON stringified trails array"
+        },
+        "updatedAt": {
+          "type": "number",
+          "description": "Timestamp of last update"
+        },
+        "generation": {
+          "type": "number",
+          "description": "The current evolution generation"
+        },
+        "topMatriarchLineage": {
+          "type": "string",
+          "description": "The name of the top matriarch lineage"
+        },
+        "fitnessGraph": {
+          "type": "string",
+          "description": "JSON stringified array of fitness scores"
+        },
+        "mapSize": {
+          "type": "number",
+          "description": "Grid dimension of the simulation map (e.g. 64)"
+        }
+      },
+      "required": ["userId", "dinos", "eggs", "updatedAt"]
+    },
+    "PlayerVault": {
+      "title": "PlayerVault",
+      "description": "Authenticated player's cloud-synced DNA roster, ancient unlocks, and survival titles.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Firebase Auth UID of the vault owner" },
+        "handle": { "type": "string", "description": "Player TikTok or display handle" },
+        "savedDinosJson": { "type": "string", "description": "JSON serialized saved dinosaur roster" },
+        "unlockedTitles": { "type": "array", "items": { "type": "string" } },
+        "updatedAt": { "type": "number" }
+      },
+      "required": ["uid", "handle", "savedDinosJson", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "simulations/{simulationId}": {
+      "schema": "SimulationState",
+      "description": "Stores the global ecosystem state."
+    },
+    "playerVaults/{uid}": {
+      "schema": "PlayerVault",
+      "description": "Stores per-user cloud DNA roster vaults."
+    }
+  }
+}

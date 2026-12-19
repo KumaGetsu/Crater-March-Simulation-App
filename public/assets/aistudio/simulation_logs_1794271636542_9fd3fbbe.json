@@ -1,0 +1,2751 @@
+{
+  "exportedAt": "2026-11-10T00:47:16.527Z",
+  "fatalReport": null,
+  "memory": {
+    "usedJSHeapMB": 9.5,
+    "totalJSHeapMB": 9.5,
+    "heapLimitMB": 953.7
+  },
+  "lastEntitySnapshot": {
+    "usedJSHeapMB": 9.5,
+    "totalJSHeapMB": 9.5,
+    "heapLimitMB": 953.7,
+    "entityCounts": {
+      "dinos": 23,
+      "deceasedDinos": 9,
+      "trees": 271,
+      "prey": 22,
+      "fishes": 8,
+      "critters": 9,
+      "eggs": 4,
+      "nests": 7,
+      "footprints": 0,
+      "trails": 50,
+      "scentMarks": 0,
+      "vocals": 0,
+      "combatTexts": 0,
+      "logs": 0
+    },
+    "threeJsStats": {
+      "dinoModels": 23,
+      "natureModels": 143,
+      "geometries": 157,
+      "textures": 26,
+      "renderCalls": 210
+    }
+  },
+  "serverDiagnostics": null,
+  "logs": [
+    {
+      "timestamp": "2026-11-10T00:41:48.039Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:41:48.743Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:41:49.540Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:41:50.321Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:41:51.099Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:41:51.855Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:41:52.614Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:41:53.364Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:41:54.122Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:41:54.881Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:41:55.635Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:41:56.346Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:41:57.130Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:41:57.209Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=20 Trees=268 Prey=14 Fish=8 3DModels=13",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 20,
+          "deceasedDinos": 2,
+          "trees": 268,
+          "prey": 14,
+          "fishes": 8,
+          "critters": 11,
+          "eggs": 1,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 13,
+          "natureModels": 65,
+          "geometries": 159,
+          "textures": 21,
+          "renderCalls": 53
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:41:57.947Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:41:58.682Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:41:59.434Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:00.171Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:00.901Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:01.426Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:02.371Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:03.066Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:03.981Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:04.750Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:05.577Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:06.285Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:07.053Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:07.979Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:08.721Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:09.492Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:10.459Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:11.180Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:11.921Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:12.264Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=20 Trees=268 Prey=10 Fish=8 3DModels=13",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 20,
+          "deceasedDinos": 2,
+          "trees": 268,
+          "prey": 10,
+          "fishes": 8,
+          "critters": 7,
+          "eggs": 3,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 13,
+          "natureModels": 85,
+          "geometries": 160,
+          "textures": 24,
+          "renderCalls": 53
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:42:12.714Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:13.440Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:14.247Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:14.907Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:15.669Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:16.364Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:17.059Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:17.862Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:18.645Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:19.477Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:20.205Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:20.982Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:21.717Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:22.454Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:23.590Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:24.381Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:25.176Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:25.680Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:26.558Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:27.302Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:27.447Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=20 Trees=269 Prey=11 Fish=8 3DModels=13",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 20,
+          "deceasedDinos": 3,
+          "trees": 269,
+          "prey": 11,
+          "fishes": 8,
+          "critters": 3,
+          "eggs": 4,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 1,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 13,
+          "natureModels": 85,
+          "geometries": 160,
+          "textures": 24,
+          "renderCalls": 53
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:42:28.094Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:28.857Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:29.533Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:30.313Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:31.079Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:31.833Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:32.634Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:33.585Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:34.303Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:35.067Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:35.839Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:36.631Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:37.341Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:38.135Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:38.853Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:39.560Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:40.453Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:41.160Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:41.934Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:42.481Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=18 Trees=268 Prey=18 Fish=8 3DModels=12",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 18,
+          "deceasedDinos": 5,
+          "trees": 268,
+          "prey": 18,
+          "fishes": 8,
+          "critters": 4,
+          "eggs": 6,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 4
+        },
+        "threeJsStats": {
+          "dinoModels": 12,
+          "natureModels": 88,
+          "geometries": 157,
+          "textures": 24,
+          "renderCalls": 173
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:42:42.756Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:43.606Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:44.331Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:45.090Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:45.831Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:46.614Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:47.387Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:48.074Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:48.862Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:49.561Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:50.275Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:51.048Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:51.831Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:52.589Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:53.261Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:54.057Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:54.781Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:55.478Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:56.175Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:56.880Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:57.616Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=17 Trees=268 Prey=18 Fish=8 3DModels=12",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 17,
+          "deceasedDinos": 6,
+          "trees": 268,
+          "prey": 18,
+          "fishes": 8,
+          "critters": 8,
+          "eggs": 6,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 12,
+          "natureModels": 88,
+          "geometries": 157,
+          "textures": 24,
+          "renderCalls": 173
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:42:57.681Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:58.432Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:59.160Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:42:59.851Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:00.590Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:01.373Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:02.072Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:02.857Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:03.568Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:04.407Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:05.082Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:05.806Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:06.512Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:07.289Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:08.010Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:08.760Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:09.498Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:10.366Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:11.144Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:11.843Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:12.619Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:12.685Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=17 Trees=269 Prey=21 Fish=8 3DModels=9",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 17,
+          "deceasedDinos": 6,
+          "trees": 269,
+          "prey": 21,
+          "fishes": 8,
+          "critters": 8,
+          "eggs": 8,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 9,
+          "natureModels": 118,
+          "geometries": 157,
+          "textures": 24,
+          "renderCalls": 1
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:43:13.431Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:14.143Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:14.944Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:15.722Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:16.527Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:17.238Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:18.040Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:18.743Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:19.457Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:20.226Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:20.952Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:21.694Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:22.408Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:23.160Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:23.938Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:24.647Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:25.338Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:26.162Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:26.928Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:27.667Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:27.826Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=19 Trees=270 Prey=22 Fish=8 3DModels=9",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 19,
+          "deceasedDinos": 6,
+          "trees": 270,
+          "prey": 22,
+          "fishes": 8,
+          "critters": 10,
+          "eggs": 7,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 9,
+          "natureModels": 118,
+          "geometries": 157,
+          "textures": 24,
+          "renderCalls": 1
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:43:28.557Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:30.067Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:30.743Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:31.504Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:32.258Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:33.072Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:33.837Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:34.499Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:35.218Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:36.051Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:36.727Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:37.531Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:38.358Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:39.142Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:39.986Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:40.681Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:41.479Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:42.238Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:42.874Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=20 Trees=270 Prey=21 Fish=8 3DModels=8",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 20,
+          "deceasedDinos": 7,
+          "trees": 270,
+          "prey": 21,
+          "fishes": 8,
+          "critters": 10,
+          "eggs": 5,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 8,
+          "natureModels": 118,
+          "geometries": 157,
+          "textures": 24,
+          "renderCalls": 1
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:43:42.928Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:43.681Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:44.371Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:45.257Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:45.977Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:46.773Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:47.566Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:48.375Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:49.188Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:49.932Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:50.709Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:51.588Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:52.381Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:53.140Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:53.935Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:54.780Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:55.470Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:56.324Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:57.095Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:57.851Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:57.917Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=22 Trees=271 Prey=24 Fish=8 3DModels=8",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 22,
+          "deceasedDinos": 7,
+          "trees": 271,
+          "prey": 24,
+          "fishes": 8,
+          "critters": 13,
+          "eggs": 6,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 8,
+          "natureModels": 118,
+          "geometries": 157,
+          "textures": 24,
+          "renderCalls": 1
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:43:58.634Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:43:59.393Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:00.171Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:00.982Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:01.876Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:02.670Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:03.437Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:04.146Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:04.925Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:05.648Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:06.564Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:07.323Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:08.163Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:08.909Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:09.688Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:10.561Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:11.257Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:12.099Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:12.844Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:13.008Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=23 Trees=271 Prey=21 Fish=8 3DModels=7",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 23,
+          "deceasedDinos": 8,
+          "trees": 271,
+          "prey": 21,
+          "fishes": 8,
+          "critters": 11,
+          "eggs": 4,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 1,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 7,
+          "natureModels": 134,
+          "geometries": 157,
+          "textures": 24,
+          "renderCalls": 35
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:44:13.661Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:14.468Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:15.272Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:16.060Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:16.786Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:17.569Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:18.280Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:19.095Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:19.841Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:20.726Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:21.444Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:22.192Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:22.937Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:23.727Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:24.468Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:25.175Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:26.022Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:26.743Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:27.553Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:28.018Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=23 Trees=271 Prey=21 Fish=8 3DModels=7",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 23,
+          "deceasedDinos": 8,
+          "trees": 271,
+          "prey": 21,
+          "fishes": 8,
+          "critters": 10,
+          "eggs": 4,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 1,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 7,
+          "natureModels": 134,
+          "geometries": 157,
+          "textures": 24,
+          "renderCalls": 35
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:44:28.381Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:29.162Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:30.025Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:30.903Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:31.732Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:32.569Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:33.474Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:34.171Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:35.026Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:35.747Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:36.597Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:37.373Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:38.269Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:39.048Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:40.763Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:41.440Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:42.181Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:43.023Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:43.268Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=23 Trees=271 Prey=23 Fish=8 3DModels=9",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 23,
+          "deceasedDinos": 9,
+          "trees": 271,
+          "prey": 23,
+          "fishes": 8,
+          "critters": 10,
+          "eggs": 3,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 1,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 9,
+          "natureModels": 134,
+          "geometries": 157,
+          "textures": 26,
+          "renderCalls": 113
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:44:43.780Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:44.650Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:45.504Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:46.277Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1005, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:46.838Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:47.368Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:47.895Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:48.436Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:48.939Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:49.481Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:49.982Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:50.555Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:51.091Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:51.595Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:52.096Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:52.645Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:53.147Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:53.695Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:54.226Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:54.474Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 8473ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 8473,
+        "role": "host",
+        "serverTickCount": 38676
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:44:54.745Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:55.266Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:55.796Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:56.299Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:56.840Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:57.341Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:57.860Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:57.992Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 11991ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 11991,
+        "role": "host",
+        "serverTickCount": 38676
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:44:58.332Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=23 Trees=271 Prey=22 Fish=8 3DModels=8",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 23,
+          "deceasedDinos": 9,
+          "trees": 271,
+          "prey": 22,
+          "fishes": 8,
+          "critters": 9,
+          "eggs": 4,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 8,
+          "natureModels": 140,
+          "geometries": 157,
+          "textures": 26,
+          "renderCalls": 53
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:44:58.371Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:58.875Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:59.377Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:44:59.890Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:00.407Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:00.920Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:01.440Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:01.457Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 15456ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 15456,
+        "role": "host",
+        "serverTickCount": 38676
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:45:01.943Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:02.443Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:02.944Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:03.451Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:03.992Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:04.501Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:04.851Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:04.998Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 18997ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 18997,
+        "role": "host",
+        "serverTickCount": 38676
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:45:11.777Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [ws_zombie_socket_reconnect] WebSocket silent for 7275ms (readyState=0, role=host). Force-closing zombie socket and reconnecting.",
+      "data": {
+        "silentMs": 7275,
+        "role": "host"
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:45:11.785Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:12.140Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:12.744Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:13.371Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=23 Trees=271 Prey=22 Fish=8 3DModels=8",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 23,
+          "deceasedDinos": 9,
+          "trees": 271,
+          "prey": 22,
+          "fishes": 8,
+          "critters": 9,
+          "eggs": 4,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 8,
+          "natureModels": 140,
+          "geometries": 157,
+          "textures": 26,
+          "renderCalls": 53
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:45:13.625Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:14.514Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:15.053Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:15.554Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:16.078Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:16.428Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:23.785Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:24.162Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:24.643Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:25.626Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:25.993Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 10079ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 10079,
+        "role": "host",
+        "serverTickCount": 38676
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:45:26.539Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:27.380Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:28.179Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:28.405Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=23 Trees=271 Prey=22 Fish=8 3DModels=8",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 23,
+          "deceasedDinos": 9,
+          "trees": 271,
+          "prey": 22,
+          "fishes": 8,
+          "critters": 9,
+          "eggs": 4,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 8,
+          "natureModels": 141,
+          "geometries": 157,
+          "textures": 26,
+          "renderCalls": 56
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:45:28.928Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:29.478Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 13565ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 13565,
+        "role": "host",
+        "serverTickCount": 38676
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:45:29.717Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:30.552Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:32.970Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 17057ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 17057,
+        "role": "host",
+        "serverTickCount": 38676
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:45:38.155Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [ws_zombie_socket_reconnect] WebSocket silent for 7200ms (readyState=0, role=viewer). Force-closing zombie socket and reconnecting.",
+      "data": {
+        "silentMs": 7200,
+        "role": "viewer"
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:45:38.156Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:43.427Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=23 Trees=271 Prey=22 Fish=8 3DModels=8",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 23,
+          "deceasedDinos": 9,
+          "trees": 271,
+          "prey": 22,
+          "fishes": 8,
+          "critters": 9,
+          "eggs": 4,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 8,
+          "natureModels": 142,
+          "geometries": 157,
+          "textures": 26,
+          "renderCalls": 61
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:45:45.382Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:52.582Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:52.947Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:53.445Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:45:57.474Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 10591ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 10591,
+        "role": "host",
+        "serverTickCount": 38676
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:45:58.537Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=23 Trees=271 Prey=22 Fish=8 3DModels=8",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 23,
+          "deceasedDinos": 9,
+          "trees": 271,
+          "prey": 22,
+          "fishes": 8,
+          "critters": 9,
+          "eggs": 4,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 8,
+          "natureModels": 142,
+          "geometries": 157,
+          "textures": 26,
+          "renderCalls": 61
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:46:00.592Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [ws_zombie_socket_reconnect] WebSocket silent for 6639ms (readyState=0, role=viewer). Force-closing zombie socket and reconnecting.",
+      "data": {
+        "silentMs": 6639,
+        "role": "viewer"
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:46:00.607Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:00.966Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:07.796Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:08.006Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 10120ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 10120,
+        "role": "host",
+        "serverTickCount": 38676
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:46:08.166Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:08.667Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:09.590Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:10.465Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:11.327Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:12.228Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:12.964Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:13.615Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=23 Trees=271 Prey=22 Fish=8 3DModels=8",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 23,
+          "deceasedDinos": 9,
+          "trees": 271,
+          "prey": 22,
+          "fishes": 8,
+          "critters": 9,
+          "eggs": 4,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 8,
+          "natureModels": 142,
+          "geometries": 157,
+          "textures": 26,
+          "renderCalls": 64
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:46:13.760Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:14.557Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:18.459Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 10113ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 10113,
+        "role": "host",
+        "serverTickCount": 38676
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:46:22.192Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [ws_zombie_socket_reconnect] WebSocket silent for 7213ms (readyState=0, role=viewer). Force-closing zombie socket and reconnecting.",
+      "data": {
+        "silentMs": 7213,
+        "role": "viewer"
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:46:22.194Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:22.550Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:23.042Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:23.909Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:24.811Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:25.746Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:28.634Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=23 Trees=271 Prey=22 Fish=8 3DModels=8",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 23,
+          "deceasedDinos": 9,
+          "trees": 271,
+          "prey": 22,
+          "fishes": 8,
+          "critters": 9,
+          "eggs": 4,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 8,
+          "natureModels": 142,
+          "geometries": 157,
+          "textures": 26,
+          "renderCalls": 64
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:46:28.957Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 10162ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 10162,
+        "role": "host",
+        "serverTickCount": 38676
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:46:33.355Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:39.457Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 10142ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 10142,
+        "role": "host",
+        "serverTickCount": 38676
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:46:40.555Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [ws_zombie_socket_reconnect] WebSocket silent for 7200ms (readyState=0, role=viewer). Force-closing zombie socket and reconnecting.",
+      "data": {
+        "silentMs": 7200,
+        "role": "viewer"
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:46:40.557Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:40.946Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:41.432Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:42.361Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:43.255Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:43.758Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=23 Trees=271 Prey=22 Fish=8 3DModels=8",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 23,
+          "deceasedDinos": 9,
+          "trees": 271,
+          "prey": 22,
+          "fishes": 8,
+          "critters": 9,
+          "eggs": 4,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 8,
+          "natureModels": 142,
+          "geometries": 157,
+          "textures": 26,
+          "renderCalls": 1
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:46:44.221Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:44.973Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:45.688Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:46.557Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:47.355Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:48.142Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:48.934Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:49.843Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:49.997Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 10100ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 10100,
+        "role": "host",
+        "serverTickCount": 38676
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:46:50.510Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:51.399Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:52.246Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:52.917Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:53.728Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:54.509Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:55.438Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:55.940Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:56.349Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:56.839Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:57.971Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:58.795Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:46:59.104Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=23 Trees=271 Prey=22 Fish=8 3DModels=23",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 23,
+          "deceasedDinos": 9,
+          "trees": 271,
+          "prey": 22,
+          "fishes": 8,
+          "critters": 9,
+          "eggs": 4,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 23,
+          "natureModels": 143,
+          "geometries": 157,
+          "textures": 26,
+          "renderCalls": 210
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:46:59.561Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:00.110Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:00.456Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:00.457Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 10101ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 10101,
+        "role": "host",
+        "serverTickCount": 38676
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:47:00.978Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:01.754Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:02.511Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:03.623Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:04.099Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:04.550Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:04.913Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:05.562Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:06.495Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:07.348Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:08.163Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:08.947Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:09.916Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:10.731Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:10.957Z",
+      "type": "WARNING",
+      "message": "[VIEWER] [app_stream_stall_detected] No server tick received for 10098ms on host view — querying /api/server/diagnostics and resyncing world.",
+      "data": {
+        "silentMs": 10098,
+        "role": "host",
+        "serverTickCount": 38676
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:47:11.419Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:12.165Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:13.094Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:13.709Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:14.196Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=9.5MB/9.5MB | Dinos=23 Trees=271 Prey=22 Fish=8 3DModels=23",
+      "data": {
+        "usedJSHeapMB": 9.5,
+        "totalJSHeapMB": 9.5,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 23,
+          "deceasedDinos": 9,
+          "trees": 271,
+          "prey": 22,
+          "fishes": 8,
+          "critters": 9,
+          "eggs": 4,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 50,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 23,
+          "natureModels": 143,
+          "geometries": 157,
+          "textures": 26,
+          "renderCalls": 210
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-10T00:47:14.656Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:15.373Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    },
+    {
+      "timestamp": "2026-11-10T00:47:16.168Z",
+      "type": "WARNING",
+      "message": "[VIEWER] WebSocket closed (code=1006, reason=none) — switching to SSE fallback & reconnecting"
+    }
+  ]
+}

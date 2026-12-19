@@ -1,0 +1,6 @@
+{
+  "name": "Crater March Simulation",
+  "description": "An interactive, isometric pixel-art dinosaur survival simulation designed for live stream interactivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,42 @@
+{
+  "@verify_tester": {
+    "handle": "@verify_tester",
+    "displayHandle": "@verify_tester",
+    "displayName": "verify_tester",
+    "currentStreak": 1,
+    "bestStreak": 1,
+    "extractionStreak": 0,
+    "bestExtractionStreak": 0,
+    "sessionStreak": 2,
+    "expMultiplier": 1.05,
+    "streakGrowthMultiplier": 1.05,
+    "lastLoginDate": "2026-11-16",
+    "totalLogins": 1,
+    "totalDnaShards": 6,
+    "totalExtractions": 0,
+    "savedDinos": [],
+    "tiktokVerified": true,
+    "sessionToken": "tt_ver_mwjthbr7_c2d0ylu9",
+    "updatedAt": 1794867020279
+  },
+  "@inspector": {
+    "handle": "@inspector",
+    "displayHandle": "@inspector",
+    "displayName": "inspector",
+    "currentStreak": 1,
+    "bestStreak": 1,
+    "extractionStreak": 0,
+    "bestExtractionStreak": 0,
+    "sessionStreak": 1,
+    "expMultiplier": 1.05,
+    "streakGrowthMultiplier": 1.05,
+    "lastLoginDate": "2026-11-16",
+    "totalLogins": 1,
+    "totalDnaShards": 6,
+    "totalExtractions": 0,
+    "savedDinos": [],
+    "tiktokVerified": true,
+    "sessionToken": "tt_ver_mwjthrzw_qt23sszd",
+    "updatedAt": 1794867040508
+  }
+}

@@ -1,0 +1,2325 @@
+{
+  "exportedAt": "2026-11-26T22:34:16.268Z",
+  "clientEnvironment": {
+    "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "viewport": {
+      "width": 384,
+      "height": 832,
+      "dpr": 2.8125
+    },
+    "online": true,
+    "visibilityState": "visible",
+    "url": "https://ais-dev-i4njkevzzrkhok2yk67bge-4948711892.us-east1.run.app/"
+  },
+  "clientSummary": {
+    "totalLogsCount": 61,
+    "warningsCount": 0,
+    "errorsCount": 0,
+    "hasFatalCrash": false
+  },
+  "clientContext": {
+    "handle": "@NoctisCorvum",
+    "controlledDinoId": "o3deh90qp",
+    "subspecies": "Spinosaurus",
+    "tier": "ancient",
+    "clientX": 152.41,
+    "clientY": 127.07,
+    "serverTargetX": 152.41,
+    "serverTargetY": 127.07,
+    "joyActive": false,
+    "joyVx": 0,
+    "joyVy": 0,
+    "keysActiveCount": 0,
+    "rpcSeq": 14486,
+    "updatedAt": "2026-11-26T22:34:07.620Z"
+  },
+  "recentWarningsAndErrors": [],
+  "fatalReport": null,
+  "memory": {
+    "usedJSHeapMB": 104,
+    "totalJSHeapMB": 117.3,
+    "heapLimitMB": 953.7
+  },
+  "lastEntitySnapshot": {
+    "usedJSHeapMB": 104,
+    "totalJSHeapMB": 117.3,
+    "heapLimitMB": 953.7,
+    "entityCounts": {
+      "dinos": 32,
+      "deceasedDinos": 5,
+      "trees": 6202,
+      "rocks": 949,
+      "prey": 18,
+      "fishes": 0,
+      "critters": 0,
+      "eggs": 14,
+      "nests": 7,
+      "footprints": 96,
+      "trails": 242,
+      "scentMarks": 0,
+      "vocals": 0,
+      "combatTexts": 2,
+      "logs": 0
+    },
+    "threeJsStats": {
+      "dinoModels": 18,
+      "natureModels": 0,
+      "geometries": 231,
+      "textures": 37,
+      "renderCalls": 141
+    }
+  },
+  "serverDiagnostics": {
+    "ok": true,
+    "serverOnline": true,
+    "serverSleeping": false,
+    "manuallyStoppedByHost": false,
+    "serverTick": 26789,
+    "masterTickPhase": 10,
+    "lastTickMs": 1795732456174,
+    "timeSinceLastTickMs": 42,
+    "resetId": 1795731789896,
+    "wsClientsCount": 1,
+    "sseClientsCount": 0,
+    "activeControllersCount": 1,
+    "activeControllers": [
+      {
+        "slotIndex": 1,
+        "handle": "noctiscorvum",
+        "displayHandle": "@NoctisCorvum",
+        "possessedDinoId": "o3deh90qp",
+        "subspecies": "Spinosaurus",
+        "lastSequence": 14458,
+        "lastProcessedSeq": 14458,
+        "vx": 0,
+        "vy": 0,
+        "isRunning": false,
+        "lastHeartbeatMs": 1795732455622
+      }
+    ],
+    "dinosCount": 32,
+    "eggsCount": 2,
+    "memoryMB": {
+      "rss": 526.5,
+      "heapUsed": 166.7,
+      "heapTotal": 207.2
+    },
+    "diagnosticsLog": [
+      {
+        "id": "diag_1795732437283_k6oc1",
+        "timestamp": 1795732437283,
+        "isoTime": "2026-11-26T22:33:57.283Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=513.6MB Heap=155.8MB/197.1MB | Dinos=32 Trees=6200 Prey=2 Fish=3",
+        "extra": {
+          "rssMB": 513.6,
+          "heapUsedMB": 155.8,
+          "heapTotalMB": 197.1,
+          "dinos": 32,
+          "deceasedDinos": 5,
+          "trees": 6200,
+          "prey": 2,
+          "fishes": 3,
+          "critters": 1,
+          "footprints": 100,
+          "trails": 90,
+          "scentMarks": 80,
+          "vocals": 0,
+          "combatTexts": 3,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795732406776_yvwwu",
+        "timestamp": 1795732406776,
+        "isoTime": "2026-11-26T22:33:26.776Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=523.5MB Heap=175MB/211.9MB | Dinos=32 Trees=6201 Prey=6 Fish=3",
+        "extra": {
+          "rssMB": 523.5,
+          "heapUsedMB": 175,
+          "heapTotalMB": 211.9,
+          "dinos": 32,
+          "deceasedDinos": 5,
+          "trees": 6201,
+          "prey": 6,
+          "fishes": 3,
+          "critters": 4,
+          "footprints": 101,
+          "trails": 91,
+          "scentMarks": 76,
+          "vocals": 0,
+          "combatTexts": 1,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795732376256_xpux4",
+        "timestamp": 1795732376256,
+        "isoTime": "2026-11-26T22:32:56.256Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=508.6MB Heap=180.9MB/209.4MB | Dinos=32 Trees=6200 Prey=9 Fish=3",
+        "extra": {
+          "rssMB": 508.6,
+          "heapUsedMB": 180.9,
+          "heapTotalMB": 209.4,
+          "dinos": 32,
+          "deceasedDinos": 5,
+          "trees": 6200,
+          "prey": 9,
+          "fishes": 3,
+          "critters": 4,
+          "footprints": 100,
+          "trails": 90,
+          "scentMarks": 80,
+          "vocals": 0,
+          "combatTexts": 0,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795732345746_vr6yv",
+        "timestamp": 1795732345746,
+        "isoTime": "2026-11-26T22:32:25.746Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=508.2MB Heap=167.8MB/200.1MB | Dinos=30 Trees=6200 Prey=10 Fish=3",
+        "extra": {
+          "rssMB": 508.2,
+          "heapUsedMB": 167.8,
+          "heapTotalMB": 200.1,
+          "dinos": 30,
+          "deceasedDinos": 5,
+          "trees": 6200,
+          "prey": 10,
+          "fishes": 3,
+          "critters": 4,
+          "footprints": 100,
+          "trails": 90,
+          "scentMarks": 79,
+          "vocals": 0,
+          "combatTexts": 0,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795732315221_g8l72",
+        "timestamp": 1795732315221,
+        "isoTime": "2026-11-26T22:31:55.221Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=508.2MB Heap=145.5MB/195.4MB | Dinos=32 Trees=6200 Prey=8 Fish=3",
+        "extra": {
+          "rssMB": 508.2,
+          "heapUsedMB": 145.5,
+          "heapTotalMB": 195.4,
+          "dinos": 32,
+          "deceasedDinos": 3,
+          "trees": 6200,
+          "prey": 8,
+          "fishes": 3,
+          "critters": 3,
+          "footprints": 103,
+          "trails": 92,
+          "scentMarks": 80,
+          "vocals": 0,
+          "combatTexts": 0,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795732284417_vfuuq",
+        "timestamp": 1795732284417,
+        "isoTime": "2026-11-26T22:31:24.417Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=509.7MB Heap=172.5MB/200.9MB | Dinos=33 Trees=6200 Prey=7 Fish=3",
+        "extra": {
+          "rssMB": 509.7,
+          "heapUsedMB": 172.5,
+          "heapTotalMB": 200.9,
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6200,
+          "prey": 7,
+          "fishes": 3,
+          "critters": 4,
+          "footprints": 101,
+          "trails": 90,
+          "scentMarks": 78,
+          "vocals": 0,
+          "combatTexts": 0,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795732253091_8yio0",
+        "timestamp": 1795732253091,
+        "isoTime": "2026-11-26T22:30:53.091Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=502.8MB Heap=168.4MB/212.1MB | Dinos=33 Trees=6199 Prey=6 Fish=3",
+        "extra": {
+          "rssMB": 502.8,
+          "heapUsedMB": 168.4,
+          "heapTotalMB": 212.1,
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6199,
+          "prey": 6,
+          "fishes": 3,
+          "critters": 3,
+          "footprints": 100,
+          "trails": 90,
+          "scentMarks": 80,
+          "vocals": 0,
+          "combatTexts": 0,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795732222170_ngs6i",
+        "timestamp": 1795732222170,
+        "isoTime": "2026-11-26T22:30:22.170Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=501.7MB Heap=152.1MB/212.1MB | Dinos=33 Trees=6200 Prey=6 Fish=3",
+        "extra": {
+          "rssMB": 501.7,
+          "heapUsedMB": 152.1,
+          "heapTotalMB": 212.1,
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6200,
+          "prey": 6,
+          "fishes": 3,
+          "critters": 1,
+          "footprints": 100,
+          "trails": 90,
+          "scentMarks": 80,
+          "vocals": 0,
+          "combatTexts": 2,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795732191005_4enuk",
+        "timestamp": 1795732191005,
+        "isoTime": "2026-11-26T22:29:51.005Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=498.7MB Heap=159MB/213.6MB | Dinos=33 Trees=6200 Prey=5 Fish=2",
+        "extra": {
+          "rssMB": 498.7,
+          "heapUsedMB": 159,
+          "heapTotalMB": 213.6,
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6200,
+          "prey": 5,
+          "fishes": 2,
+          "critters": 2,
+          "footprints": 100,
+          "trails": 90,
+          "scentMarks": 80,
+          "vocals": 0,
+          "combatTexts": 0,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795732159752_dph27",
+        "timestamp": 1795732159752,
+        "isoTime": "2026-11-26T22:29:19.752Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=483.6MB Heap=163.6MB/196.4MB | Dinos=33 Trees=6200 Prey=5 Fish=3",
+        "extra": {
+          "rssMB": 483.6,
+          "heapUsedMB": 163.6,
+          "heapTotalMB": 196.4,
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6200,
+          "prey": 5,
+          "fishes": 3,
+          "critters": 3,
+          "footprints": 100,
+          "trails": 90,
+          "scentMarks": 80,
+          "vocals": 0,
+          "combatTexts": 2,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795732128865_rv963",
+        "timestamp": 1795732128865,
+        "isoTime": "2026-11-26T22:28:48.865Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=614.8MB Heap=311.2MB/353.1MB | Dinos=33 Trees=6200 Prey=7 Fish=3",
+        "extra": {
+          "rssMB": 614.8,
+          "heapUsedMB": 311.2,
+          "heapTotalMB": 353.1,
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6200,
+          "prey": 7,
+          "fishes": 3,
+          "critters": 5,
+          "footprints": 100,
+          "trails": 90,
+          "scentMarks": 80,
+          "vocals": 0,
+          "combatTexts": 0,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795732098230_lbgbq",
+        "timestamp": 1795732098230,
+        "isoTime": "2026-11-26T22:28:18.230Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=559.9MB Heap=252.5MB/293.3MB | Dinos=33 Trees=6200 Prey=12 Fish=3",
+        "extra": {
+          "rssMB": 559.9,
+          "heapUsedMB": 252.5,
+          "heapTotalMB": 293.3,
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6200,
+          "prey": 12,
+          "fishes": 3,
+          "critters": 9,
+          "footprints": 100,
+          "trails": 90,
+          "scentMarks": 80,
+          "vocals": 0,
+          "combatTexts": 1,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795732067473_qk7hg",
+        "timestamp": 1795732067473,
+        "isoTime": "2026-11-26T22:27:47.473Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=517.4MB Heap=204.3MB/241.3MB | Dinos=31 Trees=6200 Prey=10 Fish=3",
+        "extra": {
+          "rssMB": 517.4,
+          "heapUsedMB": 204.3,
+          "heapTotalMB": 241.3,
+          "dinos": 31,
+          "deceasedDinos": 2,
+          "trees": 6200,
+          "prey": 10,
+          "fishes": 3,
+          "critters": 6,
+          "footprints": 100,
+          "trails": 90,
+          "scentMarks": 79,
+          "vocals": 0,
+          "combatTexts": 2,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795732036925_tcb8y",
+        "timestamp": 1795732036925,
+        "isoTime": "2026-11-26T22:27:16.925Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=502.1MB Heap=158.8MB/206.1MB | Dinos=27 Trees=6201 Prey=14 Fish=1",
+        "extra": {
+          "rssMB": 502.1,
+          "heapUsedMB": 158.8,
+          "heapTotalMB": 206.1,
+          "dinos": 27,
+          "deceasedDinos": 2,
+          "trees": 6201,
+          "prey": 14,
+          "fishes": 1,
+          "critters": 7,
+          "footprints": 100,
+          "trails": 90,
+          "scentMarks": 78,
+          "vocals": 0,
+          "combatTexts": 0,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795732006340_1gqkc",
+        "timestamp": 1795732006340,
+        "isoTime": "2026-11-26T22:26:46.340Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=496.7MB Heap=153.7MB/207.9MB | Dinos=26 Trees=6200 Prey=14 Fish=2",
+        "extra": {
+          "rssMB": 496.7,
+          "heapUsedMB": 153.7,
+          "heapTotalMB": 207.9,
+          "dinos": 26,
+          "deceasedDinos": 2,
+          "trees": 6200,
+          "prey": 14,
+          "fishes": 2,
+          "critters": 6,
+          "footprints": 102,
+          "trails": 90,
+          "scentMarks": 79,
+          "vocals": 0,
+          "combatTexts": 0,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795731976002_b8z07",
+        "timestamp": 1795731976002,
+        "isoTime": "2026-11-26T22:26:16.002Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=496.9MB Heap=144.1MB/209.1MB | Dinos=25 Trees=6200 Prey=14 Fish=3",
+        "extra": {
+          "rssMB": 496.9,
+          "heapUsedMB": 144.1,
+          "heapTotalMB": 209.1,
+          "dinos": 25,
+          "deceasedDinos": 2,
+          "trees": 6200,
+          "prey": 14,
+          "fishes": 3,
+          "critters": 4,
+          "footprints": 101,
+          "trails": 90,
+          "scentMarks": 79,
+          "vocals": 0,
+          "combatTexts": 1,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795731945490_1rm7k",
+        "timestamp": 1795731945490,
+        "isoTime": "2026-11-26T22:25:45.490Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=495.6MB Heap=177.8MB/215.9MB | Dinos=25 Trees=6200 Prey=14 Fish=2",
+        "extra": {
+          "rssMB": 495.6,
+          "heapUsedMB": 177.8,
+          "heapTotalMB": 215.9,
+          "dinos": 25,
+          "deceasedDinos": 2,
+          "trees": 6200,
+          "prey": 14,
+          "fishes": 2,
+          "critters": 7,
+          "footprints": 100,
+          "trails": 90,
+          "scentMarks": 71,
+          "vocals": 0,
+          "combatTexts": 1,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795731915188_83nlj",
+        "timestamp": 1795731915188,
+        "isoTime": "2026-11-26T22:25:15.188Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=493.1MB Heap=184.3MB/212.4MB | Dinos=24 Trees=6200 Prey=13 Fish=0",
+        "extra": {
+          "rssMB": 493.1,
+          "heapUsedMB": 184.3,
+          "heapTotalMB": 212.4,
+          "dinos": 24,
+          "deceasedDinos": 1,
+          "trees": 6200,
+          "prey": 13,
+          "fishes": 0,
+          "critters": 6,
+          "footprints": 100,
+          "trails": 90,
+          "scentMarks": 79,
+          "vocals": 0,
+          "combatTexts": 0,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795731884912_lgumm",
+        "timestamp": 1795731884912,
+        "isoTime": "2026-11-26T22:24:44.912Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=635.6MB Heap=343.2MB/380.6MB | Dinos=24 Trees=6200 Prey=13 Fish=1",
+        "extra": {
+          "rssMB": 635.6,
+          "heapUsedMB": 343.2,
+          "heapTotalMB": 380.6,
+          "dinos": 24,
+          "deceasedDinos": 0,
+          "trees": 6200,
+          "prey": 13,
+          "fishes": 1,
+          "critters": 6,
+          "footprints": 100,
+          "trails": 90,
+          "scentMarks": 80,
+          "vocals": 0,
+          "combatTexts": 0,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795731854695_x4xut",
+        "timestamp": 1795731854695,
+        "isoTime": "2026-11-26T22:24:14.695Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=583.4MB Heap=305.3MB/331.6MB | Dinos=24 Trees=6200 Prey=6 Fish=0",
+        "extra": {
+          "rssMB": 583.4,
+          "heapUsedMB": 305.3,
+          "heapTotalMB": 331.6,
+          "dinos": 24,
+          "deceasedDinos": 0,
+          "trees": 6200,
+          "prey": 6,
+          "fishes": 0,
+          "critters": 1,
+          "footprints": 102,
+          "trails": 90,
+          "scentMarks": 80,
+          "vocals": 0,
+          "combatTexts": 2,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795731824477_bubq7",
+        "timestamp": 1795731824477,
+        "isoTime": "2026-11-26T22:23:44.477Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=543.9MB Heap=256MB/286.8MB | Dinos=18 Trees=6200 Prey=3 Fish=3",
+        "extra": {
+          "rssMB": 543.9,
+          "heapUsedMB": 256,
+          "heapTotalMB": 286.8,
+          "dinos": 18,
+          "deceasedDinos": 0,
+          "trees": 6200,
+          "prey": 3,
+          "fishes": 3,
+          "critters": 2,
+          "footprints": 103,
+          "trails": 91,
+          "scentMarks": 58,
+          "vocals": 0,
+          "combatTexts": 1,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 1
+        }
+      },
+      {
+        "id": "diag_1795731794421_j6eon",
+        "timestamp": 1795731794421,
+        "isoTime": "2026-11-26T22:23:14.421Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=529.6MB Heap=174.7MB/222.2MB | Dinos=12 Trees=5964 Prey=1 Fish=3",
+        "extra": {
+          "rssMB": 529.6,
+          "heapUsedMB": 174.7,
+          "heapTotalMB": 222.2,
+          "dinos": 12,
+          "deceasedDinos": 0,
+          "trees": 5964,
+          "prey": 1,
+          "fishes": 3,
+          "critters": 0,
+          "footprints": 104,
+          "trails": 91,
+          "scentMarks": 3,
+          "vocals": 0,
+          "combatTexts": 0,
+          "wsClients": 1,
+          "sseClients": 0,
+          "activeControllers": 0
+        }
+      },
+      {
+        "id": "diag_1795731774365_046h7",
+        "timestamp": 1795731774365,
+        "isoTime": "2026-11-26T22:22:54.365Z",
+        "level": "INFO",
+        "phase": "server.memoryTelemetry",
+        "message": "[MEMORY_TELEMETRY] RSS=471.7MB Heap=236.4MB/265.7MB | Dinos=15 Trees=6200 Prey=2 Fish=3",
+        "extra": {
+          "rssMB": 471.7,
+          "heapUsedMB": 236.4,
+          "heapTotalMB": 265.7,
+          "dinos": 15,
+          "deceasedDinos": 0,
+          "trees": 6200,
+          "prey": 2,
+          "fishes": 3,
+          "critters": 0,
+          "footprints": 101,
+          "trails": 25,
+          "scentMarks": 6,
+          "vocals": 0,
+          "combatTexts": 0,
+          "wsClients": 0,
+          "sseClients": 0,
+          "activeControllers": 0
+        }
+      }
+    ]
+  },
+  "logs": [
+    {
+      "timestamp": "2026-11-26T22:22:56.536Z",
+      "type": "OVERLAY",
+      "message": "[ThreeMapOverlay] Initialized Pure 3D Perspective Engine (384x624)"
+    },
+    {
+      "timestamp": "2026-11-26T22:22:56.784Z",
+      "type": "MODEL",
+      "message": "Preloading all 10 dinosaur 3D models (checking phone visual cache first)..."
+    },
+    {
+      "timestamp": "2026-11-26T22:22:56.785Z",
+      "type": "MODEL",
+      "message": "Loading 3D asset for subspecies 'Trex' (/models/Trex.glb)"
+    },
+    {
+      "timestamp": "2026-11-26T22:22:58.550Z",
+      "type": "OVERLAY",
+      "message": "[ThreeMapOverlay] Initialized Pure 3D Perspective Engine (384x624)"
+    },
+    {
+      "timestamp": "2026-11-26T22:22:59.887Z",
+      "type": "MODEL",
+      "message": "Preloading all 10 dinosaur 3D models (checking phone visual cache first)..."
+    },
+    {
+      "timestamp": "2026-11-26T22:23:00.078Z",
+      "type": "MODEL",
+      "message": "Loading 3D asset for subspecies 'Triceratops' (/models/Triceratops.glb)"
+    },
+    {
+      "timestamp": "2026-11-26T22:23:00.318Z",
+      "type": "MODEL",
+      "message": "Loading 3D asset for subspecies 'Stegosaurus' (/models/Stegosaurus.glb)"
+    },
+    {
+      "timestamp": "2026-11-26T22:23:00.718Z",
+      "type": "MODEL",
+      "message": "Loading 3D asset for subspecies 'Pterodactylus' (/models/Pterodactylus.glb)"
+    },
+    {
+      "timestamp": "2026-11-26T22:23:00.722Z",
+      "type": "MODEL",
+      "message": "Loading 3D asset for subspecies 'Plesiosaurus' (/models/Plesiosaurus.glb)"
+    },
+    {
+      "timestamp": "2026-11-26T22:23:00.725Z",
+      "type": "MODEL",
+      "message": "Loading 3D asset for subspecies 'Oviraptor' (/models/Oviraptor.glb)"
+    },
+    {
+      "timestamp": "2026-11-26T22:23:00.727Z",
+      "type": "MODEL",
+      "message": "Loading 3D asset for subspecies 'Spinosaurus' (/models/Spinosaurus.glb)"
+    },
+    {
+      "timestamp": "2026-11-26T22:23:00.733Z",
+      "type": "MODEL",
+      "message": "Loading 3D asset for subspecies 'Pachycephalosaurus' (/models/Pachycephalosaurus.glb)"
+    },
+    {
+      "timestamp": "2026-11-26T22:23:01.827Z",
+      "type": "MODEL",
+      "message": "Loading 3D asset for subspecies 'Carnotaurus' (/models/Carnotaurus.glb)"
+    },
+    {
+      "timestamp": "2026-11-26T22:23:02.287Z",
+      "type": "MODEL",
+      "message": "Loading 3D asset for subspecies 'Ankylosaurus' (/models/Ankylosaurus.glb)"
+    },
+    {
+      "timestamp": "2026-11-26T22:23:03.064Z",
+      "type": "MODEL",
+      "message": "Preload completed: 10/10 dinosaur models ready."
+    },
+    {
+      "timestamp": "2026-11-26T22:23:03.064Z",
+      "type": "MODEL",
+      "message": "Preload completed: 10/10 dinosaur models ready."
+    },
+    {
+      "timestamp": "2026-11-26T22:23:09.267Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=16 Trees=6200 Rocks=947 Prey=3 Fish=3 3DModels=0",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 16,
+          "deceasedDinos": 0,
+          "trees": 6200,
+          "rocks": 947,
+          "prey": 3,
+          "fishes": 3,
+          "critters": 2,
+          "eggs": 8,
+          "nests": 6,
+          "footprints": 220,
+          "trails": 77,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {}
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:23:24.686Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=16 Trees=5950 Rocks=949 Prey=1 Fish=2 3DModels=0",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 16,
+          "deceasedDinos": 0,
+          "trees": 5950,
+          "rocks": 949,
+          "prey": 1,
+          "fishes": 2,
+          "critters": 0,
+          "eggs": 9,
+          "nests": 6,
+          "footprints": 220,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {}
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:23:39.715Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=17 Trees=6201 Rocks=949 Prey=2 Fish=0 3DModels=0",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 17,
+          "deceasedDinos": 0,
+          "trees": 6201,
+          "rocks": 949,
+          "prey": 2,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 8,
+          "nests": 6,
+          "footprints": 220,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {}
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:23:54.840Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=18 Trees=6201 Rocks=949 Prey=2 Fish=0 3DModels=17",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 18,
+          "deceasedDinos": 0,
+          "trees": 6201,
+          "rocks": 949,
+          "prey": 2,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 8,
+          "nests": 6,
+          "footprints": 192,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 17,
+          "natureModels": 0,
+          "geometries": 207,
+          "textures": 31,
+          "renderCalls": 122
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:24:09.970Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=18 Trees=6201 Rocks=949 Prey=2 Fish=0 3DModels=17",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 18,
+          "deceasedDinos": 0,
+          "trees": 6201,
+          "rocks": 949,
+          "prey": 2,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 8,
+          "nests": 6,
+          "footprints": 45,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 17,
+          "natureModels": 0,
+          "geometries": 207,
+          "textures": 31,
+          "renderCalls": 122
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:24:25.030Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=18 Trees=6201 Rocks=949 Prey=2 Fish=0 3DModels=17",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 18,
+          "deceasedDinos": 0,
+          "trees": 6201,
+          "rocks": 949,
+          "prey": 2,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 8,
+          "nests": 6,
+          "footprints": 54,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 17,
+          "natureModels": 0,
+          "geometries": 208,
+          "textures": 32,
+          "renderCalls": 29
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:24:40.127Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=24 Trees=6202 Rocks=949 Prey=3 Fish=0 3DModels=17",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 24,
+          "deceasedDinos": 0,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 3,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 8,
+          "nests": 6,
+          "footprints": 43,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 17,
+          "natureModels": 0,
+          "geometries": 208,
+          "textures": 32,
+          "renderCalls": 29
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:24:55.201Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=24 Trees=6202 Rocks=949 Prey=4 Fish=0 3DModels=17",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 24,
+          "deceasedDinos": 0,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 4,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 8,
+          "nests": 6,
+          "footprints": 26,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 17,
+          "natureModels": 0,
+          "geometries": 210,
+          "textures": 32,
+          "renderCalls": 130
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:25:10.268Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=23 Trees=6202 Rocks=949 Prey=5 Fish=0 3DModels=16",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 23,
+          "deceasedDinos": 1,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 5,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 8,
+          "nests": 6,
+          "footprints": 35,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 16,
+          "natureModels": 0,
+          "geometries": 210,
+          "textures": 32,
+          "renderCalls": 132
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:25:25.303Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=22 Trees=6202 Rocks=949 Prey=8 Fish=0 3DModels=16",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 22,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 8,
+          "fishes": 0,
+          "critters": 3,
+          "eggs": 8,
+          "nests": 6,
+          "footprints": 54,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 1,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 16,
+          "natureModels": 0,
+          "geometries": 210,
+          "textures": 32,
+          "renderCalls": 132
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:25:40.354Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=25 Trees=6202 Rocks=949 Prey=13 Fish=0 3DModels=15",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 25,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 13,
+          "fishes": 0,
+          "critters": 4,
+          "eggs": 7,
+          "nests": 7,
+          "footprints": 69,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 15,
+          "natureModels": 0,
+          "geometries": 208,
+          "textures": 32,
+          "renderCalls": 122
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:25:55.407Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=25 Trees=6203 Rocks=949 Prey=14 Fish=3 3DModels=15",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 25,
+          "deceasedDinos": 2,
+          "trees": 6203,
+          "rocks": 949,
+          "prey": 14,
+          "fishes": 3,
+          "critters": 2,
+          "eggs": 9,
+          "nests": 7,
+          "footprints": 23,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 1,
+          "combatTexts": 2,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 15,
+          "natureModels": 0,
+          "geometries": 210,
+          "textures": 32,
+          "renderCalls": 125
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:26:10.608Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=25 Trees=6203 Rocks=949 Prey=16 Fish=0 3DModels=15",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 25,
+          "deceasedDinos": 2,
+          "trees": 6203,
+          "rocks": 949,
+          "prey": 16,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 9,
+          "nests": 7,
+          "footprints": 26,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 15,
+          "natureModels": 0,
+          "geometries": 210,
+          "textures": 32,
+          "renderCalls": 125
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:26:25.679Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=25 Trees=6203 Rocks=949 Prey=16 Fish=0 3DModels=15",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 25,
+          "deceasedDinos": 2,
+          "trees": 6203,
+          "rocks": 949,
+          "prey": 16,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 10,
+          "nests": 7,
+          "footprints": 32,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 15,
+          "natureModels": 0,
+          "geometries": 211,
+          "textures": 32,
+          "renderCalls": 125
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:26:40.794Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=25 Trees=6202 Rocks=949 Prey=16 Fish=0 3DModels=15",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 25,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 16,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 15,
+          "nests": 7,
+          "footprints": 28,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 15,
+          "natureModels": 0,
+          "geometries": 211,
+          "textures": 32,
+          "renderCalls": 125
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:26:55.869Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=25 Trees=6202 Rocks=949 Prey=15 Fish=0 3DModels=15",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 25,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 15,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 21,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 15,
+          "natureModels": 0,
+          "geometries": 211,
+          "textures": 32,
+          "renderCalls": 119
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:27:10.926Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=25 Trees=6202 Rocks=949 Prey=15 Fish=0 3DModels=15",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 25,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 15,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 12,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 15,
+          "natureModels": 0,
+          "geometries": 123,
+          "textures": 32,
+          "renderCalls": 41
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:27:25.936Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=28 Trees=6202 Rocks=949 Prey=15 Fish=0 3DModels=15",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 28,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 15,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 88,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 2,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 15,
+          "natureModels": 0,
+          "geometries": 123,
+          "textures": 32,
+          "renderCalls": 41
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:27:41.072Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=31 Trees=6202 Rocks=949 Prey=15 Fish=0 3DModels=15",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 31,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 15,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 220,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 15,
+          "natureModels": 0,
+          "geometries": 126,
+          "textures": 32,
+          "renderCalls": 50
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:27:56.161Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=33 Trees=6202 Rocks=949 Prey=15 Fish=0 3DModels=15",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 15,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 220,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 1,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 15,
+          "natureModels": 0,
+          "geometries": 126,
+          "textures": 32,
+          "renderCalls": 50
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:28:11.168Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=33 Trees=6202 Rocks=949 Prey=16 Fish=0 3DModels=15",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 16,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 141,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 15,
+          "natureModels": 0,
+          "geometries": 127,
+          "textures": 32,
+          "renderCalls": 49
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:28:26.166Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=33 Trees=6202 Rocks=949 Prey=16 Fish=0 3DModels=15",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 16,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 82,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 15,
+          "natureModels": 0,
+          "geometries": 127,
+          "textures": 32,
+          "renderCalls": 49
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:28:41.270Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=33 Trees=6202 Rocks=949 Prey=16 Fish=0 3DModels=15",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 16,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 58,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 15,
+          "natureModels": 0,
+          "geometries": 315,
+          "textures": 32,
+          "renderCalls": 228
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:28:56.323Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=33 Trees=6202 Rocks=949 Prey=17 Fish=3 3DModels=15",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 17,
+          "fishes": 3,
+          "critters": 1,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 163,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 15,
+          "natureModels": 0,
+          "geometries": 315,
+          "textures": 32,
+          "renderCalls": 228
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:29:11.370Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=33 Trees=6202 Rocks=949 Prey=17 Fish=2 3DModels=20",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 17,
+          "fishes": 2,
+          "critters": 1,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 107,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 20,
+          "natureModels": 0,
+          "geometries": 328,
+          "textures": 37,
+          "renderCalls": 133
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:29:26.454Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=33 Trees=6202 Rocks=949 Prey=17 Fish=3 3DModels=20",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 17,
+          "fishes": 3,
+          "critters": 1,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 179,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 1,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 20,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 154
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:29:41.477Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=33 Trees=6202 Rocks=949 Prey=17 Fish=3 3DModels=20",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 17,
+          "fishes": 3,
+          "critters": 1,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 34,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 20,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 154
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:29:56.695Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=33 Trees=6202 Rocks=949 Prey=16 Fish=1 3DModels=20",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 16,
+          "fishes": 1,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 135,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 20,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 142
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:30:11.734Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=33 Trees=6202 Rocks=949 Prey=17 Fish=2 3DModels=20",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 17,
+          "fishes": 2,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 204,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 1,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 20,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 142
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:30:26.818Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=33 Trees=6202 Rocks=949 Prey=17 Fish=3 3DModels=20",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 17,
+          "fishes": 3,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 137,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 20,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 145
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:30:41.816Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=33 Trees=6202 Rocks=949 Prey=17 Fish=3 3DModels=20",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 17,
+          "fishes": 3,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 1,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 20,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 145
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:30:56.867Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=33 Trees=6202 Rocks=949 Prey=17 Fish=0 3DModels=20",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 17,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 151,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 20,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 150
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:31:11.911Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=33 Trees=6202 Rocks=949 Prey=17 Fish=0 3DModels=20",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 17,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 12,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 20,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 150
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:31:27.018Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=33 Trees=6202 Rocks=949 Prey=18 Fish=0 3DModels=20",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 33,
+          "deceasedDinos": 2,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 18,
+          "fishes": 0,
+          "critters": 1,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 176,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 20,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 152
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:31:42.212Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=32 Trees=6202 Rocks=949 Prey=18 Fish=0 3DModels=20",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 32,
+          "deceasedDinos": 3,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 18,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 60,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 20,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 152
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:31:57.319Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=32 Trees=6202 Rocks=949 Prey=18 Fish=0 3DModels=19",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 32,
+          "deceasedDinos": 3,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 18,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 220,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 1,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 19,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 152
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:32:12.369Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=31 Trees=6202 Rocks=949 Prey=18 Fish=0 3DModels=19",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 31,
+          "deceasedDinos": 4,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 18,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 220,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 19,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 152
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:32:27.407Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=30 Trees=6202 Rocks=949 Prey=18 Fish=0 3DModels=19",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 30,
+          "deceasedDinos": 5,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 18,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 19,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 152
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:32:42.498Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=30 Trees=6202 Rocks=949 Prey=18 Fish=0 3DModels=18",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 30,
+          "deceasedDinos": 5,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 18,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 35,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 1,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 18,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 142
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:32:57.516Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=30 Trees=6202 Rocks=949 Prey=18 Fish=0 3DModels=18",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 30,
+          "deceasedDinos": 5,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 18,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 18,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 142
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:33:12.562Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=32 Trees=6202 Rocks=949 Prey=18 Fish=0 3DModels=18",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 32,
+          "deceasedDinos": 5,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 18,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 37,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 18,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 144
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:33:27.697Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=32 Trees=6202 Rocks=949 Prey=18 Fish=0 3DModels=18",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 32,
+          "deceasedDinos": 5,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 18,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 18,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 146
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:33:42.811Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=32 Trees=6202 Rocks=949 Prey=18 Fish=0 3DModels=18",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 32,
+          "deceasedDinos": 5,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 18,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 0,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 18,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 145
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:33:57.915Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=32 Trees=6202 Rocks=949 Prey=18 Fish=0 3DModels=18",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 32,
+          "deceasedDinos": 5,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 18,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 57,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 0,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 18,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 145
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-26T22:34:12.950Z",
+      "type": "PERFORMANCE",
+      "message": "[MEMORY_TELEMETRY] Heap=104MB/117.3MB | Dinos=32 Trees=6202 Rocks=949 Prey=18 Fish=0 3DModels=18",
+      "data": {
+        "usedJSHeapMB": 104,
+        "totalJSHeapMB": 117.3,
+        "heapLimitMB": 953.7,
+        "entityCounts": {
+          "dinos": 32,
+          "deceasedDinos": 5,
+          "trees": 6202,
+          "rocks": 949,
+          "prey": 18,
+          "fishes": 0,
+          "critters": 0,
+          "eggs": 14,
+          "nests": 7,
+          "footprints": 96,
+          "trails": 242,
+          "scentMarks": 0,
+          "vocals": 0,
+          "combatTexts": 2,
+          "logs": 0
+        },
+        "threeJsStats": {
+          "dinoModels": 18,
+          "natureModels": 0,
+          "geometries": 231,
+          "textures": 37,
+          "renderCalls": 141
+        }
+      }
+    }
+  ]
+}

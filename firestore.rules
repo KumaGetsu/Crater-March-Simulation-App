@@ -1,0 +1,93 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAuthorizedHost() {
+      return isSignedIn()
+             && request.auth.token.email_verified == true
+             && request.auth.token.email == 'midd.chris@gmail.com';
+    }
+    
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_.\\-]+$');
+    }
+
+    function incoming() { return request.resource.data; }
+    function existing() { return resource.data; }
+
+    function isValidSimulationState(data) {
+      return data.keys().hasAll(['userId', 'dinos', 'eggs', 'updatedAt'])
+             && data.keys().hasOnly(['userId', 'hostEmail', 'resetId', 'mapSize', 'dinos', 'eggs', 'hazards', 'waterPools', 'trails', 'updatedAt', 'generation', 'topMatriarchLineage', 'fitnessGraph'])
+             && data.userId is string && data.userId.size() > 0 && data.userId.size() <= 128
+             && (!data.keys().hasAny(['hostEmail']) || (data.hostEmail is string && data.hostEmail.size() <= 128))
+             && (!data.keys().hasAny(['resetId']) || (data.resetId is number))
+             && data.dinos is string && data.dinos.size() <= 900000 // up to 900kb
+             && data.eggs is string && data.eggs.size() <= 900000
+             && data.updatedAt is number
+             && (!data.keys().hasAny(['mapSize']) || (data.mapSize is number && data.mapSize > 0 && data.mapSize <= 1024))
+             && (!data.keys().hasAny(['hazards']) || (data.hazards is string && data.hazards.size() <= 900000))
+             && (!data.keys().hasAny(['waterPools']) || (data.waterPools is string && data.waterPools.size() <= 900000))
+             && (!data.keys().hasAny(['trails']) || (data.trails is string && data.trails.size() <= 900000))
+             && (!data.keys().hasAny(['generation']) || (data.generation is number))
+             && (!data.keys().hasAny(['topMatriarchLineage']) || (data.topMatriarchLineage is string && data.topMatriarchLineage.size() <= 200))
+             && (!data.keys().hasAny(['fitnessGraph']) || (data.fitnessGraph is string && data.fitnessGraph.size() <= 900000));
+    }
+
+    match /simulations/{simulationId} {
+      allow read: if true; // Public read for the stream overlay and joined clients
+
+      allow create: if isAuthorizedHost()
+                    && isValidId(simulationId)
+                    && isValidSimulationState(incoming())
+                    && incoming().keys().size() >= 4 && incoming().keys().size() <= 14;
+
+      allow update: if isAuthorizedHost()
+                    && isValidId(simulationId)
+                    && isValidSimulationState(incoming())
+                    && (
+                      incoming().diff(existing()).affectedKeys().hasOnly(['userId', 'hostEmail', 'resetId', 'mapSize', 'dinos', 'eggs', 'hazards', 'waterPools', 'trails', 'updatedAt', 'generation', 'topMatriarchLineage', 'fitnessGraph'])
+                    );
+                    
+      allow delete: if isAuthorizedHost()
+                    && isValidId(simulationId);
+
+      match /actions/{actionId} {
+        allow read: if true;
+        allow write: if isAuthorizedHost();
+      }
+    }
+
+    match /sponsorProfiles/{handleId} {
+      allow read: if true;
+      allow create, update: if isAuthorizedHost()
+                            && isValidId(handleId)
+                            && incoming().keys().hasAll(['handle', 'currentStreak', 'bestStreak', 'updatedAt'])
+                            && incoming().handle is string && incoming().handle.size() <= 80
+                            && incoming().currentStreak is number && incoming().currentStreak >= 1
+                            && incoming().bestStreak is number && incoming().bestStreak >= 1
+                            && incoming().updatedAt is number;
+      allow delete: if isAuthorizedHost();
+    }
+
+    match /playerVaults/{uid} {
+      allow read: if isSignedIn() && request.auth.uid == uid;
+      allow create, update: if isSignedIn()
+                            && request.auth.uid == uid
+                            && isValidId(uid)
+                            && incoming().keys().hasAll(['uid', 'handle', 'savedDinosJson', 'updatedAt'])
+                            && incoming().uid == uid
+                            && incoming().handle is string && incoming().handle.size() <= 80
+                            && incoming().savedDinosJson is string && incoming().savedDinosJson.size() <= 500000
+                            && incoming().updatedAt is number;
+      allow delete: if isSignedIn() && request.auth.uid == uid;
+    }
+  }
+}

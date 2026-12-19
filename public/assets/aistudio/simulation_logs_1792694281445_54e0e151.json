@@ -1,0 +1,1251 @@
+[
+  {
+    "timestamp": "2026-10-22T18:25:01.143Z",
+    "type": "WEBGL",
+    "message": "[WebGL] Initialized context (ANGLE (ARM, Mali-G57 MC2, OpenGL ES 3.2), max texture: 8192px)",
+    "data": {
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "vendor": "Google Inc. (ARM)",
+      "renderer": "ANGLE (ARM, Mali-G57 MC2, OpenGL ES 3.2)",
+      "maxTextureSize": 8192,
+      "shadingLanguageVersion": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)"
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:25:01.304Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Initialized 3D viewport (384x680)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:01.343Z",
+    "type": "MODEL",
+    "message": "Preloading all 10 dinosaur 3D models in background..."
+  },
+  {
+    "timestamp": "2026-10-22T18:25:01.345Z",
+    "type": "MODEL",
+    "message": "Loading 3D asset for subspecies 'Trex' (/models/Trex.glb)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:01.729Z",
+    "type": "WEBGL",
+    "message": "[WebGL] Initialized context (ANGLE (ARM, Mali-G57 MC2, OpenGL ES 3.2), max texture: 8192px)",
+    "data": {
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "vendor": "Google Inc. (ARM)",
+      "renderer": "ANGLE (ARM, Mali-G57 MC2, OpenGL ES 3.2)",
+      "maxTextureSize": 8192,
+      "shadingLanguageVersion": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)"
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:25:01.783Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Initialized 3D viewport (384x680)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:01.815Z",
+    "type": "MODEL",
+    "message": "Loading 3D asset for subspecies 'Pterodactylus' (/models/Pterodactylus.glb)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:01.827Z",
+    "type": "MODEL",
+    "message": "Loading 3D asset for subspecies 'Plesiosaurus' (/models/Plesiosaurus.glb)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:01.834Z",
+    "type": "MODEL",
+    "message": "Loading 3D asset for subspecies 'Oviraptor' (/models/Oviraptor.glb)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:01.837Z",
+    "type": "MODEL",
+    "message": "Loading 3D asset for subspecies 'Spinosaurus' (/models/Spinosaurus.glb)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:01.838Z",
+    "type": "MODEL",
+    "message": "Loading 3D asset for subspecies 'Triceratops' (/models/Triceratops.glb)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:01.841Z",
+    "type": "MODEL",
+    "message": "Loading 3D asset for subspecies 'Pachycephalosaurus' (/models/Pachycephalosaurus.glb)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:02.655Z",
+    "type": "MODEL",
+    "message": "Preloading all 10 dinosaur 3D models in background..."
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.587Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Model 'Oviraptor' validated successfully",
+    "data": {
+      "meshCount": 1,
+      "skinnedMeshCount": 1,
+      "vertexCount": 932,
+      "boneCount": 16,
+      "animationCount": 7,
+      "clips": [
+        "idle",
+        "walk",
+        "attack",
+        "dead",
+        "dino",
+        "Armature  Dino|Take 001.001",
+        "Armature  Dino|Take 001.002"
+      ],
+      "boundingBox": {
+        "min": {
+          "x": -1.1825477704405787,
+          "y": 0.003791821739874823,
+          "z": -4.5062491011893595
+        },
+        "max": {
+          "x": 1.182548049837351,
+          "y": 4.836772246628713,
+          "z": 3.5572643022960193
+        },
+        "size": {
+          "x": 2.3650958202779298,
+          "y": 4.832980424888838,
+          "z": 8.063513403485379
+        }
+      },
+      "boundingSphereRadius": 4.846948174744681,
+      "materialType": "MeshStandardMaterial",
+      "hasTexture": true
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.590Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Valkyrie (Oviraptor, baseLen: 8.1)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.599Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Model 'Trex' validated successfully",
+    "data": {
+      "meshCount": 1,
+      "skinnedMeshCount": 1,
+      "vertexCount": 416,
+      "boneCount": 16,
+      "animationCount": 7,
+      "clips": [
+        "idle",
+        "walk",
+        "attack",
+        "dead",
+        "dino",
+        "Armature  Dino|Take 001.001",
+        "Armature  Dino|Take 001.002"
+      ],
+      "boundingBox": {
+        "min": {
+          "x": -1.320257503539324,
+          "y": 0.0001339646026129843,
+          "z": -3.933853892455524
+        },
+        "max": {
+          "x": 1.320257503539324,
+          "y": 5.541777395287286,
+          "z": 4.122929271690573
+        },
+        "size": {
+          "x": 2.640515007078648,
+          "y": 5.541643430684673,
+          "z": 8.056783164146097
+        }
+      },
+      "boundingSphereRadius": 5.064432010836115,
+      "materialType": "MeshStandardMaterial",
+      "hasTexture": true
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.609Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Model 'Plesiosaurus' validated successfully",
+    "data": {
+      "meshCount": 1,
+      "skinnedMeshCount": 1,
+      "vertexCount": 444,
+      "boneCount": 16,
+      "animationCount": 7,
+      "clips": [
+        "idle",
+        "walk",
+        "attack",
+        "dead",
+        "dino",
+        "Armature  Dino|Take 001.001",
+        "Armature  Dino|Take 001.002"
+      ],
+      "boundingBox": {
+        "min": {
+          "x": -2.1646298453990362,
+          "y": 0.041110994831976624,
+          "z": -4.675728726581243
+        },
+        "max": {
+          "x": 2.1646298453990362,
+          "y": 4.761844193724392,
+          "z": 5.594116359180973
+        },
+        "size": {
+          "x": 4.3292596907980725,
+          "y": 4.7207331988924155,
+          "z": 10.269845085762215
+        }
+      },
+      "boundingSphereRadius": 6.051808190347914,
+      "materialType": "MeshStandardMaterial",
+      "hasTexture": true
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.610Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Ghost (Plesiosaurus, baseLen: 10.3)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.611Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Whisper (Plesiosaurus, baseLen: 10.3)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.621Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Model 'Triceratops' validated successfully",
+    "data": {
+      "meshCount": 1,
+      "skinnedMeshCount": 1,
+      "vertexCount": 570,
+      "boneCount": 16,
+      "animationCount": 7,
+      "clips": [
+        "idle",
+        "walk",
+        "attack",
+        "dead",
+        "dino",
+        "Armature  Dino|Take 001.001",
+        "Armature  Dino|Take 001.002"
+      ],
+      "boundingBox": {
+        "min": {
+          "x": -1.6972677782177925,
+          "y": 0.004739931026395858,
+          "z": -4.22506485538626
+        },
+        "max": {
+          "x": 1.6972677782177925,
+          "y": 4.489191859526118,
+          "z": 4.801557508740317
+        },
+        "size": {
+          "x": 3.394535556435585,
+          "y": 4.4844519284997215,
+          "z": 9.026622364126577
+        }
+      },
+      "boundingSphereRadius": 5.3177319424610054,
+      "materialType": "MeshStandardMaterial",
+      "hasTexture": true
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.623Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Ghost (Triceratops, baseLen: 9.0)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.625Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Whisper (Triceratops, baseLen: 9.0)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.633Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Model 'Pterodactylus' validated successfully",
+    "data": {
+      "meshCount": 1,
+      "skinnedMeshCount": 1,
+      "vertexCount": 1018,
+      "boneCount": 16,
+      "animationCount": 5,
+      "clips": [
+        "idle",
+        "walk",
+        "attack",
+        "dead",
+        "dino"
+      ],
+      "boundingBox": {
+        "min": {
+          "x": -4.300835133250112,
+          "y": 0.08283041850813735,
+          "z": -2.4463411458828412
+        },
+        "max": {
+          "x": 4.300354048609734,
+          "y": 5.574317826614476,
+          "z": 5.321834935126508
+        },
+        "size": {
+          "x": 8.601189181859844,
+          "y": 5.491487408106339,
+          "z": 7.768176081009349
+        }
+      },
+      "boundingSphereRadius": 6.412516060820025,
+      "materialType": "MeshStandardMaterial",
+      "hasTexture": true
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.635Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Valkyrie (Pterodactylus, baseLen: 8.6)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.636Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Wraith (Pterodactylus, baseLen: 8.6)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.642Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Model 'Pachycephalosaurus' validated successfully",
+    "data": {
+      "meshCount": 1,
+      "skinnedMeshCount": 1,
+      "vertexCount": 478,
+      "boneCount": 16,
+      "animationCount": 7,
+      "clips": [
+        "idle",
+        "walk",
+        "attack",
+        "dead",
+        "dino",
+        "Armature  Dino|Take 001.001",
+        "Armature  Dino|Take 001.002"
+      ],
+      "boundingBox": {
+        "min": {
+          "x": -1.4494563452899458,
+          "y": -0.007711540480863595,
+          "z": -4.464139785676712
+        },
+        "max": {
+          "x": 1.4494563452899458,
+          "y": 5.2832462680987975,
+          "z": 3.8030107857227122
+        },
+        "size": {
+          "x": 2.8989126905798916,
+          "y": 5.290957808579661,
+          "z": 8.267150571399425
+        }
+      },
+      "boundingSphereRadius": 5.117218675461434,
+      "materialType": "MeshStandardMaterial",
+      "hasTexture": true
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.643Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Revenant (Pachycephalosaurus, baseLen: 8.3)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.644Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Goliath (Pachycephalosaurus, baseLen: 8.3)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.656Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Model 'Spinosaurus' validated successfully",
+    "data": {
+      "meshCount": 1,
+      "skinnedMeshCount": 1,
+      "vertexCount": 471,
+      "boneCount": 16,
+      "animationCount": 7,
+      "clips": [
+        "idle",
+        "walk",
+        "attack",
+        "dead",
+        "dino",
+        "Armature  Dino|Take 001.001",
+        "Armature  Dino|Take 001.002"
+      ],
+      "boundingBox": {
+        "min": {
+          "x": -1.2872312049549473,
+          "y": 0.004740126450193886,
+          "z": -4.150187715658833
+        },
+        "max": {
+          "x": 1.2992719019931214,
+          "y": 4.908831413196347,
+          "z": 4.7867646837988005
+        },
+        "size": {
+          "x": 2.5865031069480686,
+          "y": 4.904091286746152,
+          "z": 8.936952399457635
+        }
+      },
+      "boundingSphereRadius": 5.258546088539187,
+      "materialType": "MeshStandardMaterial",
+      "hasTexture": true
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.659Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Phantom (Spinosaurus, baseLen: 8.9)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:03.729Z",
+    "type": "MODEL",
+    "message": "Loading 3D asset for subspecies 'Stegosaurus' (/models/Stegosaurus.glb)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:04.331Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Model 'Stegosaurus' validated successfully",
+    "data": {
+      "meshCount": 1,
+      "skinnedMeshCount": 1,
+      "vertexCount": 647,
+      "boneCount": 16,
+      "animationCount": 7,
+      "clips": [
+        "idle",
+        "walk",
+        "attack",
+        "dead",
+        "dino",
+        "Armature  Dino|Take 001.001",
+        "Armature  Dino|Take 001.002"
+      ],
+      "boundingBox": {
+        "min": {
+          "x": -1.76034364849329,
+          "y": 0.00473918526061094,
+          "z": -4.982857986961359
+        },
+        "max": {
+          "x": 1.760343462228775,
+          "y": 4.384042464164479,
+          "z": 4.809666216510887
+        },
+        "size": {
+          "x": 3.520687110722065,
+          "y": 4.379303278903868,
+          "z": 9.792524203472247
+        }
+      },
+      "boundingSphereRadius": 5.645065659844278,
+      "materialType": "MeshStandardMaterial",
+      "hasTexture": true
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:25:04.401Z",
+    "type": "MODEL",
+    "message": "Loading 3D asset for subspecies 'Carnotaurus' (/models/Carnotaurus.glb)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:05.374Z",
+    "type": "VIEWER",
+    "message": "[DinoModelViewer] Successfully displayed 3D specimen for Pterodactylus"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:05.568Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Model 'Carnotaurus' validated successfully",
+    "data": {
+      "meshCount": 1,
+      "skinnedMeshCount": 1,
+      "vertexCount": 515,
+      "boneCount": 16,
+      "animationCount": 7,
+      "clips": [
+        "idle",
+        "walk",
+        "attack",
+        "dead",
+        "dino",
+        "Armature  Dino|Take 001.001",
+        "Armature  Dino|Take 001.002"
+      ],
+      "boundingBox": {
+        "min": {
+          "x": -1.2619951739907267,
+          "y": 0.03171666136683856,
+          "z": -4.5279007764579635
+        },
+        "max": {
+          "x": 1.2619951739907267,
+          "y": 4.251362808962507,
+          "z": 3.905919591267611
+        },
+        "size": {
+          "x": 2.5239903479814534,
+          "y": 4.219646147595668,
+          "z": 8.433820367725573
+        }
+      },
+      "boundingSphereRadius": 4.881220822772855,
+      "materialType": "MeshStandardMaterial",
+      "hasTexture": true
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:25:05.705Z",
+    "type": "MODEL",
+    "message": "Loading 3D asset for subspecies 'Ankylosaurus' (/models/Ankylosaurus.glb)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:06.010Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Model 'Ankylosaurus' validated successfully",
+    "data": {
+      "meshCount": 1,
+      "skinnedMeshCount": 1,
+      "vertexCount": 479,
+      "boneCount": 16,
+      "animationCount": 5,
+      "clips": [
+        "idle",
+        "walk",
+        "attack",
+        "dead",
+        "dino"
+      ],
+      "boundingBox": {
+        "min": {
+          "x": -2.0672570914030075,
+          "y": 0.004740074057004108,
+          "z": -4.635360214587052
+        },
+        "max": {
+          "x": 2.0672570914030075,
+          "y": 3.94184315078033,
+          "z": 4.315900143468425
+        },
+        "size": {
+          "x": 4.134514182806015,
+          "y": 3.937103076723326,
+          "z": 8.951260358055476
+        }
+      },
+      "boundingSphereRadius": 5.308484957176195,
+      "materialType": "MeshStandardMaterial",
+      "hasTexture": true
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:25:06.476Z",
+    "type": "MODEL",
+    "message": "Preload completed: 10/10 dinosaur models ready."
+  },
+  {
+    "timestamp": "2026-10-22T18:25:06.477Z",
+    "type": "MODEL",
+    "message": "Preload completed: 10/10 dinosaur models ready."
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.370Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Leviathan (Pterodactylus, baseLen: 8.6)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.370Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Goliath (Pterodactylus, baseLen: 8.6)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.371Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Whisper (Plesiosaurus, baseLen: 10.3)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.372Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Leviathan (Plesiosaurus, baseLen: 10.3)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.372Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Colossus (Plesiosaurus, baseLen: 10.3)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.374Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Phantom (Plesiosaurus, baseLen: 10.3)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.375Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Phantom (Carnotaurus, baseLen: 8.4)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.375Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Phantom (Carnotaurus, baseLen: 8.4)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.376Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Leviathan (Carnotaurus, baseLen: 8.4)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.376Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Whisper (Trex, baseLen: 8.1)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.377Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Specter (Trex, baseLen: 8.1)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.377Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Specter (Trex, baseLen: 8.1)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.378Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Leviathan (Spinosaurus, baseLen: 8.9)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.378Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Titan (Spinosaurus, baseLen: 8.9)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.379Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Banshee (Spinosaurus, baseLen: 8.9)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.379Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Ghost (Stegosaurus, baseLen: 9.8)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.380Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Wraith (Stegosaurus, baseLen: 9.8)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.381Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Whisper (Triceratops, baseLen: 9.0)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.383Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Phantom (Triceratops, baseLen: 9.0)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.384Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Banshee (Ankylosaurus, baseLen: 9.0)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.385Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Ghost (Ankylosaurus, baseLen: 9.0)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.385Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Behemoth (Ankylosaurus, baseLen: 9.0)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.386Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Kappa (Triceratops, baseLen: 9.0)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.386Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Lambda (Triceratops, baseLen: 9.0)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.387Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Leviathan (Trex, baseLen: 8.1)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.387Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Leviathan (Carnotaurus, baseLen: 8.4)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.387Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Titan (Plesiosaurus, baseLen: 10.3)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.388Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Spirit (Pachycephalosaurus, baseLen: 8.3)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.388Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for @dino_explorer (Pterodactylus, baseLen: 8.6)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.389Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Behemoth (Triceratops, baseLen: 9.0)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.389Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Shadow (Plesiosaurus, baseLen: 10.3)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.390Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Colossus (Stegosaurus, baseLen: 9.8)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.390Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Titan (Ankylosaurus, baseLen: 9.0)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:08.390Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Whisper (Spinosaurus, baseLen: 8.9)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:09.409Z",
+    "type": "VIEWER",
+    "message": "[DinoModelViewer] Successfully displayed 3D specimen for Triceratops"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:34.034Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 34 dinosaurs, 12 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:39.010Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Iota (Pachycephalosaurus, baseLen: 8.3)"
+  },
+  {
+    "timestamp": "2026-10-22T18:25:39.011Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for Kappa (Pachycephalosaurus, baseLen: 8.3)"
+  },
+  {
+    "timestamp": "2026-10-22T18:26:00.679Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 36 dinosaurs, 11 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:26:00.687Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Ecosystem character models audit (ALL_MODELS_READY)",
+    "data": {
+      "totalCharacters": 36,
+      "validSubspeciesCount": 36,
+      "invalidSubspeciesCount": 0,
+      "modelsCachedCount": 36,
+      "modelsPendingCount": 0,
+      "subspeciesBreakdown": {
+        "Pterodactylus": 3,
+        "Plesiosaurus": 6,
+        "Carnotaurus": 4,
+        "Trex": 4,
+        "Spinosaurus": 4,
+        "Stegosaurus": 3,
+        "Triceratops": 5,
+        "Ankylosaurus": 4,
+        "Pachycephalosaurus": 3
+      },
+      "status": "ALL_MODELS_READY",
+      "issues": []
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:26:08.782Z",
+    "type": "VIEWER",
+    "message": "[DinoModelViewer] Successfully displayed 3D specimen for Spinosaurus"
+  },
+  {
+    "timestamp": "2026-10-22T18:26:31.701Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 36 dinosaurs, 26 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:26:44.855Z",
+    "type": "ACTION",
+    "message": "[App] Manual camera drag initiated - entering cinematic view"
+  },
+  {
+    "timestamp": "2026-10-22T18:26:44.893Z",
+    "type": "ACTION",
+    "message": "[App] Manual camera drag initiated - entering cinematic view"
+  },
+  {
+    "timestamp": "2026-10-22T18:27:01.286Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 35 dinosaurs, 27 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:27:01.294Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Ecosystem character models audit (ALL_MODELS_READY)",
+    "data": {
+      "totalCharacters": 35,
+      "validSubspeciesCount": 35,
+      "invalidSubspeciesCount": 0,
+      "modelsCachedCount": 35,
+      "modelsPendingCount": 0,
+      "subspeciesBreakdown": {
+        "Pterodactylus": 3,
+        "Plesiosaurus": 6,
+        "Carnotaurus": 4,
+        "Trex": 4,
+        "Spinosaurus": 4,
+        "Stegosaurus": 3,
+        "Triceratops": 5,
+        "Ankylosaurus": 3,
+        "Pachycephalosaurus": 3
+      },
+      "status": "ALL_MODELS_READY",
+      "issues": []
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:27:23.094Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 33 dinosaurs, 15 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:27:41.734Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 32 dinosaurs, 26 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:27:41.752Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Ecosystem character models audit (ALL_MODELS_READY)",
+    "data": {
+      "totalCharacters": 32,
+      "validSubspeciesCount": 32,
+      "invalidSubspeciesCount": 0,
+      "modelsCachedCount": 32,
+      "modelsPendingCount": 0,
+      "subspeciesBreakdown": {
+        "Pterodactylus": 3,
+        "Plesiosaurus": 5,
+        "Carnotaurus": 3,
+        "Trex": 4,
+        "Spinosaurus": 4,
+        "Stegosaurus": 3,
+        "Triceratops": 4,
+        "Ankylosaurus": 3,
+        "Pachycephalosaurus": 3
+      },
+      "status": "ALL_MODELS_READY",
+      "issues": []
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:27:54.791Z",
+    "type": "VIEWER",
+    "message": "[DinoModelViewer] Successfully displayed 3D specimen for Spinosaurus"
+  },
+  {
+    "timestamp": "2026-10-22T18:28:15.000Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 32 dinosaurs, 30 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:28:31.303Z",
+    "type": "VIEWER",
+    "message": "[DinoModelViewer] Successfully displayed 3D specimen for Spinosaurus"
+  },
+  {
+    "timestamp": "2026-10-22T18:28:42.715Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 32 dinosaurs, 34 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:28:42.726Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Ecosystem character models audit (ALL_MODELS_READY)",
+    "data": {
+      "totalCharacters": 32,
+      "validSubspeciesCount": 32,
+      "invalidSubspeciesCount": 0,
+      "modelsCachedCount": 32,
+      "modelsPendingCount": 0,
+      "subspeciesBreakdown": {
+        "Pterodactylus": 3,
+        "Plesiosaurus": 5,
+        "Carnotaurus": 3,
+        "Trex": 4,
+        "Spinosaurus": 4,
+        "Stegosaurus": 3,
+        "Triceratops": 4,
+        "Ankylosaurus": 3,
+        "Pachycephalosaurus": 3
+      },
+      "status": "ALL_MODELS_READY",
+      "issues": []
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:29:06.566Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 31 dinosaurs, 34 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:29:32.991Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 29 dinosaurs, 34 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:29:32.999Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Ecosystem character models audit (ALL_MODELS_READY)",
+    "data": {
+      "totalCharacters": 29,
+      "validSubspeciesCount": 29,
+      "invalidSubspeciesCount": 0,
+      "modelsCachedCount": 29,
+      "modelsPendingCount": 0,
+      "subspeciesBreakdown": {
+        "Pterodactylus": 3,
+        "Plesiosaurus": 4,
+        "Carnotaurus": 3,
+        "Trex": 3,
+        "Spinosaurus": 4,
+        "Stegosaurus": 3,
+        "Triceratops": 3,
+        "Ankylosaurus": 3,
+        "Pachycephalosaurus": 3
+      },
+      "status": "ALL_MODELS_READY",
+      "issues": []
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:29:53.020Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for @NoctisCorvum (Trex, baseLen: 8.1)"
+  },
+  {
+    "timestamp": "2026-10-22T18:29:58.893Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 30 dinosaurs, 2 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:30:19.320Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 29 dinosaurs, 5 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:30:19.324Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Ecosystem character models audit (ALL_MODELS_READY)",
+    "data": {
+      "totalCharacters": 29,
+      "validSubspeciesCount": 29,
+      "invalidSubspeciesCount": 0,
+      "modelsCachedCount": 29,
+      "modelsPendingCount": 0,
+      "subspeciesBreakdown": {
+        "Pterodactylus": 3,
+        "Plesiosaurus": 4,
+        "Carnotaurus": 2,
+        "Trex": 4,
+        "Spinosaurus": 4,
+        "Stegosaurus": 3,
+        "Triceratops": 3,
+        "Ankylosaurus": 3,
+        "Pachycephalosaurus": 3
+      },
+      "status": "ALL_MODELS_READY",
+      "issues": []
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:30:41.642Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 27 dinosaurs, 8 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:31:03.934Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 27 dinosaurs, 3 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:31:03.936Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Ecosystem character models audit (ALL_MODELS_READY)",
+    "data": {
+      "totalCharacters": 28,
+      "validSubspeciesCount": 28,
+      "invalidSubspeciesCount": 0,
+      "modelsCachedCount": 28,
+      "modelsPendingCount": 0,
+      "subspeciesBreakdown": {
+        "Pterodactylus": 3,
+        "Plesiosaurus": 4,
+        "Carnotaurus": 2,
+        "Trex": 4,
+        "Spinosaurus": 4,
+        "Stegosaurus": 3,
+        "Ankylosaurus": 3,
+        "Triceratops": 2,
+        "Pachycephalosaurus": 3
+      },
+      "status": "ALL_MODELS_READY",
+      "issues": []
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:31:21.220Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 25 dinosaurs, 6 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:31:38.971Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 24 dinosaurs, 12 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:31:38.975Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Ecosystem character models audit (ALL_MODELS_READY)",
+    "data": {
+      "totalCharacters": 25,
+      "validSubspeciesCount": 25,
+      "invalidSubspeciesCount": 0,
+      "modelsCachedCount": 25,
+      "modelsPendingCount": 0,
+      "subspeciesBreakdown": {
+        "Pterodactylus": 3,
+        "Plesiosaurus": 4,
+        "Carnotaurus": 2,
+        "Trex": 4,
+        "Spinosaurus": 4,
+        "Stegosaurus": 2,
+        "Ankylosaurus": 2,
+        "Pachycephalosaurus": 3,
+        "Triceratops": 1
+      },
+      "status": "ALL_MODELS_READY",
+      "issues": []
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:32:02.485Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 24 dinosaurs, 0 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:32:23.123Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 24 dinosaurs, 11 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:32:23.131Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Ecosystem character models audit (ALL_MODELS_READY)",
+    "data": {
+      "totalCharacters": 25,
+      "validSubspeciesCount": 25,
+      "invalidSubspeciesCount": 0,
+      "modelsCachedCount": 25,
+      "modelsPendingCount": 0,
+      "subspeciesBreakdown": {
+        "Pterodactylus": 3,
+        "Plesiosaurus": 4,
+        "Carnotaurus": 2,
+        "Trex": 4,
+        "Spinosaurus": 4,
+        "Stegosaurus": 2,
+        "Ankylosaurus": 2,
+        "Pachycephalosaurus": 3,
+        "Triceratops": 1
+      },
+      "status": "ALL_MODELS_READY",
+      "issues": []
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:32:45.661Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 24 dinosaurs, 11 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:33:07.563Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 22 dinosaurs, 0 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:33:07.564Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Ecosystem character models audit (ALL_MODELS_READY)",
+    "data": {
+      "totalCharacters": 23,
+      "validSubspeciesCount": 23,
+      "invalidSubspeciesCount": 0,
+      "modelsCachedCount": 23,
+      "modelsPendingCount": 0,
+      "subspeciesBreakdown": {
+        "Pterodactylus": 3,
+        "Plesiosaurus": 4,
+        "Carnotaurus": 2,
+        "Trex": 3,
+        "Spinosaurus": 4,
+        "Stegosaurus": 1,
+        "Ankylosaurus": 2,
+        "Pachycephalosaurus": 3,
+        "Triceratops": 1
+      },
+      "status": "ALL_MODELS_READY",
+      "issues": []
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:33:29.045Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 22 dinosaurs, 8 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:33:52.889Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 22 dinosaurs, 12 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:33:52.907Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Ecosystem character models audit (ALL_MODELS_READY)",
+    "data": {
+      "totalCharacters": 23,
+      "validSubspeciesCount": 23,
+      "invalidSubspeciesCount": 0,
+      "modelsCachedCount": 23,
+      "modelsPendingCount": 0,
+      "subspeciesBreakdown": {
+        "Pterodactylus": 3,
+        "Plesiosaurus": 4,
+        "Carnotaurus": 2,
+        "Trex": 3,
+        "Spinosaurus": 4,
+        "Stegosaurus": 1,
+        "Ankylosaurus": 2,
+        "Pachycephalosaurus": 3,
+        "Triceratops": 1
+      },
+      "status": "ALL_MODELS_READY",
+      "issues": []
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:34:19.710Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 21 dinosaurs, 8 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:34:52.248Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 21 dinosaurs, 12 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:34:52.254Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Ecosystem character models audit (ALL_MODELS_READY)",
+    "data": {
+      "totalCharacters": 22,
+      "validSubspeciesCount": 22,
+      "invalidSubspeciesCount": 0,
+      "modelsCachedCount": 22,
+      "modelsPendingCount": 0,
+      "subspeciesBreakdown": {
+        "Pterodactylus": 3,
+        "Plesiosaurus": 4,
+        "Carnotaurus": 2,
+        "Trex": 3,
+        "Spinosaurus": 4,
+        "Stegosaurus": 1,
+        "Ankylosaurus": 1,
+        "Pachycephalosaurus": 3,
+        "Triceratops": 1
+      },
+      "status": "ALL_MODELS_READY",
+      "issues": []
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:35:31.670Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 20 dinosaurs, 5 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:36:17.185Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 18 dinosaurs, 8 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:36:17.190Z",
+    "type": "VALIDATION",
+    "message": "[ModelValidator] Ecosystem character models audit (ALL_MODELS_READY)",
+    "data": {
+      "totalCharacters": 19,
+      "validSubspeciesCount": 19,
+      "invalidSubspeciesCount": 0,
+      "modelsCachedCount": 19,
+      "modelsPendingCount": 0,
+      "subspeciesBreakdown": {
+        "Pterodactylus": 3,
+        "Plesiosaurus": 3,
+        "Carnotaurus": 2,
+        "Spinosaurus": 4,
+        "Stegosaurus": 1,
+        "Trex": 2,
+        "Pachycephalosaurus": 3,
+        "Triceratops": 1
+      },
+      "status": "ALL_MODELS_READY",
+      "issues": []
+    }
+  },
+  {
+    "timestamp": "2026-10-22T18:37:11.568Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Status: 18 dinosaurs, 13 nature 3D models rendered"
+  },
+  {
+    "timestamp": "2026-10-22T18:37:51.456Z",
+    "type": "VIEWER",
+    "message": "[DinoModelViewer] Successfully displayed 3D specimen for Trex"
+  },
+  {
+    "timestamp": "2026-10-22T18:37:51.586Z",
+    "type": "OVERLAY",
+    "message": "[ThreeMapOverlay] Bound 3D mesh for @purplesky_f5 (Spinosaurus, baseLen: 8.9)"
+  }
+]

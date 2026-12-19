@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crater March — Master Technical & Design Document</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --card-bg: #111827;
+      --border: #1f293d;
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --accent: #f59e0b;
+      --accent-glow: rgba(245, 158, 11, 0.25);
+      --code-bg: #0d1322;
+      --emerald: #10b981;
+      --cyan: #06b6d4;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem 6rem;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 3rem;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+    }
+    .header {
+      border-b: 1px solid var(--border);
+      padding-bottom: 2rem;
+      margin-bottom: 2.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      color: var(--accent);
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      width: fit-content;
+    }
+    h1 {
+      font-size: 2.35rem;
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      color: #fff;
+      line-height: 1.2;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+      padding: 1.25rem;
+      background: rgba(255, 255, 255, 0.03);
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      font-size: 0.875rem;
+    }
+    .meta-item span { display: block; color: var(--text-muted); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; }
+    .meta-item strong { color: #fff; }
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin: 1.5rem 0 2.5rem;
+      padding: 1rem;
+      background: rgba(0, 0, 0, 0.3);
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--accent);
+      color: #000;
+      padding: 0.65rem 1.25rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s ease;
+    }
+    .btn:hover {
+      background: #fbbf24;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px var(--accent-glow);
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.15);
+      box-shadow: none;
+    }
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #fff;
+      margin: 2.75rem 0 1.25rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+    h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 1.75rem 0 0.75rem;
+    }
+    p, ul, ol {
+      margin-bottom: 1.25rem;
+      color: var(--text);
+    }
+    ul, ol {
+      padding-left: 1.75rem;
+    }
+    li {
+      margin-bottom: 0.5rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0 2rem;
+      font-size: 0.9rem;
+      background: var(--code-bg);
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    th, td {
+      padding: 0.85rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: rgba(255, 255, 255, 0.05);
+      color: #fff;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      letter-spacing: 0.05em;
+    }
+    tr:last-child td { border-bottom: none; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background: var(--code-bg);
+      color: #38bdf8;
+      padding: 0.2rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.85em;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    pre {
+      background: var(--code-bg);
+      padding: 1.25rem;
+      border-radius: 8px;
+      overflow-x: auto;
+      margin: 1.25rem 0 2rem;
+      border: 1px solid var(--border);
+      font-size: 0.85rem;
+      line-height: 1.5;
+    }
+    pre code {
+      background: transparent;
+      padding: 0;
+      border: none;
+      color: #cbd5e1;
+    }
+    blockquote {
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.5rem;
+      margin: 1.5rem 0;
+      background: rgba(245, 158, 11, 0.05);
+      border-radius: 0 8px 8px 0;
+      font-style: italic;
+      color: #fde68a;
+    }
+    .highlight-card {
+      background: rgba(16, 185, 129, 0.06);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      border-radius: 10px;
+      padding: 1.25rem;
+      margin: 1.5rem 0;
+    }
+    .highlight-card h4 {
+      color: var(--emerald);
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+    @media print {
+      body { background: #fff; color: #000; padding: 0; }
+      .container { border: none; box-shadow: none; padding: 0; width: 100%; max-width: 100%; }
+      .action-bar { display: none; }
+      h2 { border-bottom-color: #ccc; color: #000; }
+      h3 { color: #b45309; }
+      code, pre { background: #f8fafc; color: #0f172a; border-color: #e2e8f0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="badge">Master Specification Dossier</div>
+      <h1>Crater March Ecosystem Simulation</h1>
+      <p style="color: var(--text-muted); font-size: 1.1rem;">Comprehensive Architectural, Biological, Mechanical & Interactivity Design Document</p>
+      <div class="meta-grid">
+        <div class="meta-item"><span>Document Version</span><strong>2.0.0 (Release Master)</strong></div>
+        <div class="meta-item"><span>Target Platform</span><strong>Web / AI Studio / Live Streaming</strong></div>
+        <div class="meta-item"><span>Rendering Architecture</span><strong>2.5D Canvas + Three.js 3D</strong></div>
+        <div class="meta-item"><span>Compiled For</span><strong>Gemini Vision Expansion</strong></div>
+      </div>
+    </div>
+
+    <div class="action-bar">
+      <a href="/Crater_March_Master_Design_Document.md" download="Crater_March_Master_Design_Document.md" class="btn">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        Download Markdown (.md)
+      </a>
+      <button onclick="window.print()" class="btn btn-secondary">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+        Print / Save to PDF
+      </button>
+      <button onclick="navigator.clipboard.writeText(window.location.href); alert('Document link copied to clipboard!');" class="btn btn-secondary">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+        Copy Document Link
+      </button>
+    </div>
+
+    <h2>1. Executive Summary & Core Vision</h2>
+    <p><strong>Crater March</strong> is a high-framerate, client-side 2.5D isometric ecosystem simulation with hybrid 3D character overlays and live-stream interactive audience engagement. Set within an ancient caldera isolated from modern geography, autonomous prehistoric organisms interact across nutritional, predatory, reproductive, and generational evolutionary imperatives.</p>
+    <ul>
+      <li><strong>Biological Realism Meets Procedural Autonomy:</strong> Dinosaurs manage complex hydration, nutritional, stamina, and stress meters. Herds are led by resilient Matriarchs with "plot armor" that establish nests, raise young, and defend territory.</li>
+      <li><strong>Live Stream & Audience Integration:</strong> Built specifically for live streaming (TikTok, Twitch, YouTube). Viewers can sponsor incubating eggs, name hatchlings, trigger environmental interventions (rain, meteors, gifts), and track multi-generational lineages.</li>
+      <li><strong>Dreamcatcher DNA & Genetic Drift:</strong> Dinosaurs inherit heritable traits and acquire point mutations and epigenetic responses, altering speed, bone density, bite force, and vision.</li>
+    </ul>
+
+    <h2>2. Technical Architecture & Component Tree</h2>
+    <table>
+      <thead>
+        <tr><th>Layer</th><th>Technology</th><th>Implementation Details</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Framework</strong></td><td>React 18+ (Vite)</td><td>Full client-side SPA with reactive state, controls HUD, and modal viewports.</td></tr>
+        <tr><td><strong>Language</strong></td><td>TypeScript</td><td>Strict typing across simulation entities, physics vectors, genetics, and combat.</td></tr>
+        <tr><td><strong>2.5D Renderer</strong></td><td>HTML5 Canvas 2D</td><td>Isometric projection, mathematical vertex alignment, z-sorting, dynamic shadows.</td></tr>
+        <tr><td><strong>3D Layer</strong></td><td>Three.js (WebGL)</td><td>Orthographic synchronization, GLTF dinosaur animation playback, altitude blending.</td></tr>
+        <tr><td><strong>Audio Engine</strong></td><td>Web Audio API</td><td>Zero external sound files; procedural oscillator and noise synthesis for roars, footsteps, and weather.</td></tr>
+        <tr><td><strong>Persistence</strong></td><td>Firebase Firestore</td><td>Cloud state snapshot saving, viewer/host URL mode synchronization (<code>?sim=...&mode=viewer</code>).</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. Terrain, Biomes & 115-Tile Catalog</h2>
+    <p>The world consists of a 64×64 isometric grid constructed using an authentic 115-tile catalog (<code>tile_000</code> to <code>tile_114</code>):</p>
+    <table>
+      <thead>
+        <tr><th>Biome Category</th><th>Tile Range</th><th>Key Characteristics & Functions</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Dirt / Earth</strong></td><td><code>tile_000</code>–<code>tile_010</code></td><td>Topsoil, rich loam, clay paths. Standard locomotion substrate.</td></tr>
+        <tr><td><strong>Mud / Peat</strong></td><td><code>tile_011</code>–`tile_021`</td><td>Damp peat, marsh silt. Formed by rainfall, slows moving dinosaurs.</td></tr>
+        <tr><td><strong>Badlands</strong></td><td><code>tile_014</code>–`tile_016`, <code>tile_047</code>–`tile_050`</td><td>Arid cracked canyon floors. Carnivore territory.</td></tr>
+        <tr><td><strong>Jungle Grass (0–3)</strong></td><td><code>tile_021</code>–`tile_040`</td><td>Dynamic growth stages from grazed turf to tall lush blades with wind swaying.</td></tr>
+        <tr><td><strong>Rock Spires</strong></td><td><code>tile_053</code>–`tile_060`</td><td>Towering rock pinnacles (<code>z = 6</code>). <strong>Designated solely for Pterodactyl nest roosting.</strong></td></tr>
+        <tr><td><strong>Rock / Mountain</strong></td><td><code>tile_061</code>–`tile_085`</td><td>Granite blocks, sheer cliff faces (<code>z >= 2</code>), low stone crags (<code>z <= 0</code>).</td></tr>
+        <tr><td><strong>Puddles & Shallows</strong></td><td><code>tile_086</code>–`tile_094`</td><td>Shorelines, shallow wading pools formed by rainfall.</td></tr>
+        <tr><td><strong>Lakes & Deep Waters</strong></td><td><code>tile_095</code>–`tile_114`</td><td>Caldera lake water with caustics. Home to Plesiosaurs and schooling fish.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>4. Prehistoric Fauna & Nesting Ecology</h2>
+    <div class="highlight-card">
+      <h4>Strict Nesting Layout Rules</h4>
+      <ul>
+        <li><strong>Pterodactyl Nests:</strong> 1×1 footprint perched on rock spires (tiles 53–60) at elevation <code>z = 6</code>. Nests and eggs rest on the spire needle peak, safe from ground carnivores.</li>
+        <li><strong>Plesiosaur Nests:</strong> 1×1 footprint submerged at the bottom of the lake (<code>z = -2</code>). Tile remains pure <code>WATER</code>; never placed on dry blocks.</li>
+        <li><strong>Carnivore Nests:</strong> 2×2 footprint in badlands/arid terrain. Separated from water sources by at least one land tile.</li>
+        <li><strong>Herbivore Nests:</strong> 3×2 footprint in lush terrain, created through the matriarch's trampling ritual.</li>
+      </ul>
+    </div>
+
+    <h2>5. Genetics & Dreamcatcher DNA</h2>
+    <p>Dinosaurs feature concentric radial genetic rings:</p>
+    <ul>
+      <li><strong>Inner Ring (Juvenile):</strong> Metabolic efficiency, cellular regeneration, olfactory receptors, visual acuity.</li>
+      <li><strong>Middle Ring (Sub-Adult):</strong> Bone density, muscle mass, max sprint speed, turning agility, pack cohesion.</li>
+      <li><strong>Outer Ring (Adult / Apex):</strong> Strike power, armor density, jaw tension threshold, territorial aggression, pain tolerance.</li>
+      <li><strong>Core / Legacy (Elder):</strong> Wisdom, territory knowledge, leadership aura.</li>
+    </ul>
+
+    <h2>6. Complete Log of Implemented User Directives</h2>
+    <ol>
+      <li><strong>Pterodactyl Spire Roosting:</strong> Verified tiles 53 to 60 as rock spires. Created elevated roosts (z = 6) with elevated nest bowl rendering and matching perching heights.</li>
+      <li><strong>Lake Bottom Plesiosaur Nests:</strong> Submerged plesiosaur nests at lake depth (z = -2) while preserving authentic water tiles.</li>
+      <li><strong>Water Buffer for Land Nests:</strong> Enforced minimum 1-tile land separation between water pools and carnivore/herbivore nests.</li>
+      <li><strong>Full 115-Tile Classification:</strong> Classified all tiles from <code>tile_000</code> through <code>tile_114</code> into dedicated pools with seasonal shifting.</li>
+      <li><strong>Matriarch Plot Armor:</strong> Safeguarded herd leaders with golden ground aura, crowns, and Maternal Fury damage bonuses.</li>
+      <li><strong>Poop Fertilization:</strong> Converted herbivore droppings into fertile compost that sprouts harvestable bushes.</li>
+      <li><strong>Sanitation Prohibition:</strong> Enforced rule preventing dinosaurs from excreting within 2.5 tiles of nests or drinking water.</li>
+      <li><strong>Carcass Transport:</strong> Allowed theropods to carry carcasses in their jaws back to the nest to feed their hatchlings.</li>
+      <li><strong>Extreme Camera Zoom (1x to 30x):</strong> Built slider and quick presets spanning full-caldera macro view to microscopic detail.</li>
+      <li><strong>365nm UV Spectral Vision:</strong> Implemented UV pass revealing invisible scent trails and camouflaged fauna.</li>
+      <li><strong>TikTok Live Interactivity:</strong> Enabled viewer-sponsored eggs, custom naming, and live gift-triggered events.</li>
+      <li><strong>3D Model Integrity Audit:</strong> Integrated automated audit tool for GLTF character rigs and animations.</li>
+    </ol>
+
+    <h2>7. Gemini Discussion Prompts for Vision Expansion</h2>
+    <blockquote>
+      <strong>Prompt 1 (Territorial Warfare):</strong> "Gemini, how can we expand our pack blackboard system so rival carnivore packs establish dynamic scent borders, perform intimidation displays, and conduct coordinated skirmishes without wiping out the entire herd?"
+    </blockquote>
+    <blockquote>
+      <strong>Prompt 2 (Epigenetic Drift):</strong> "Gemini, based on Section 5, suggest an algorithm for multi-generational genetic drift. If a lineage survives consecutive volcanic winters, what cold-adapted traits should automatically unlock?"
+    </blockquote>
+    <blockquote>
+      <strong>Prompt 3 (3D Free-Cam):</strong> "Gemini, how can we implement a smooth camera transition from the 2.5D isometric view into a third-person shoulder camera or first-person dinosaur view using our Three.js overlay?"
+    </blockquote>
+    <blockquote>
+      <strong>Prompt 4 (Multi-Streamer Ecosystem Federation):</strong> "Gemini, how can we architecture a multiplayer bridge where migrating dinosaur herds exiting one streamer's crater migrate into another streamer's crater in real-time?"
+    </blockquote>
+  </div>
+</body>
+</html>
